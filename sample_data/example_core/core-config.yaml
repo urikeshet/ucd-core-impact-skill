@@ -1,0 +1,20 @@
+# Fictional core for demos and tests (ucd-core-financials layout).
+core_name: Example Imaging Core
+short_name: EIC
+publications:
+  core_names:
+  - Example Imaging Core
+  - EIC imaging core
+  - Example Imaging Facility
+  core_staff:
+  - Thornbury, Alma
+  - Pell, Corwin
+  - Ridley, Juno
+  technique_terms:
+  - confocal
+  - light-sheet
+  - super-resolution
+  - two-photon
+  - cryo-EM
+  - live-cell imaging
+  since: '2023-07-01'

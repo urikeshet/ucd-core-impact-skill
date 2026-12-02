@@ -1,0 +1,10 @@
+# SHA-256 of lower-cased tokens that must never appear in a tracked file (see tests/test_repo_hygiene.py).
+# Add one with: python tools/add_forbidden_token.py  (prompts; the token itself is never written to the repo).
+199554a30742545e0a37092577db01efb07902f44139a60118851dfa862ec010
+5380b4faddb75750e020755413bd44fa783bd0a7c7c6bb09ee03c6944bbe881b
+c94d3e88a54e0c2ec62df59561f1db3766d2ed9c1bd60922ff36f468e6ba408b
+e011ea5bb16711456beaca051c54edca108495ffc7dc3670f09f3934d6ecc6b2
+8975e6d117de3e2f84fe36065426a01aed3926ca3f77cc431d202c4ed5beaac9
+6a6052e023679e3ba114d0dc5f0ceb9fc2414f0bcb2b886cd2ae8609b28cdc0a
+d9f4b1c4953211ff6cbedd8b5a073550f264e4967ab80481930dda6ed738fff6
+5b62813d014fc2cb8e45e987d86ae623cc806f446df58008636c7489587f50a3

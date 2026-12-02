@@ -1,0 +1,34 @@
+pi,affiliation,college,department,institution,institution_confirmed,first_use,last_use,orders,billings,excluded,nih_grants
+"Thornbury, Alma",UC Davis,College of Biological Sciences,Molecular and Cellular Biology,University of California Davis,True,2023-08-11,2026-05-31,33,6350.0,True,0
+"Stavros, Bettina",UC Davis,School of Veterinary Medicine,"Pathology, Microbiology and Immunology",University of California Davis,True,2023-07-30,2026-06-26,23,5350.0,False,0
+"Elsworth, Tariq",Ext-NP,,,Sierra Foothills Research Institute,True,2023-08-23,2026-06-14,15,4915.5,False,0
+"Quenneville, Dario",UC Davis,College of Engineering,Chemical Engineering,University of California Davis,True,2023-08-21,2026-05-18,22,4720.0,False,0
+"Thistlewood, Kenji",UC Davis,College of Biological Sciences,Molecular and Cellular Biology,University of California Davis,True,2023-10-17,2026-06-20,18,4505.0,False,0
+"Pemberton, Lucia",UC Davis,School of Medicine,Internal Medicine,University of California Davis,True,2023-07-01,2026-06-11,17,4445.0,False,2
+Coastal Biotech Inc,Ext-FP,,,Coastal Biotech Inc,True,2023-07-25,2026-01-16,6,4284.0,False,0
+"Foxhall, Greta",Ext-NP,,,Delta Valley Children's Research Center,False,2023-10-03,2025-10-01,13,3878.75,False,0
+"Easterbrook, Felix",UC Davis,College of Biological Sciences,"Neurobiology, Physiology and Behavior",University of California Davis,True,2024-04-04,2026-06-02,15,3720.0,False,0
+"Ashdown, Ravi",UC Davis,School of Medicine,Ophthalmology,University of California Davis,True,2023-07-19,2026-06-26,17,3635.0,False,0
+"Northcott, Emeka",UC Davis,School of Veterinary Medicine,"Pathology, Microbiology and Immunology",University of California Davis,True,2023-10-09,2026-06-23,13,3485.0,False,2
+"Hollingsworth, Mei",UC Davis,College of Agricultural and Environmental Sciences,Plant Sciences,University of California Davis,True,2023-07-06,2026-06-23,16,3455.0,False,1
+"Arkwright, Delphine",UC Davis,School of Medicine,Internal Medicine,University of California Davis,True,2023-09-03,2026-06-05,15,3440.0,False,3
+"Rasmussen-Hale, Ines",UC Davis,College of Agricultural and Environmental Sciences,Plant Sciences,University of California Davis,True,2023-08-04,2026-06-18,17,3215.0,False,3
+"Lindqvist, Arjun",UC Davis,College of Engineering,Biomedical Engineering,University of California Davis,True,2024-01-18,2026-06-29,12,2815.0,False,1
+"Baskerville, Tomas",UC Davis,College of Engineering,Biomedical Engineering,University of California Davis,True,2023-07-11,2026-05-26,14,2640.0,False,2
+"Underhill, Marisol",UC Davis,School of Medicine,Cell Biology and Human Anatomy,University of California Davis,True,2024-03-22,2026-03-23,9,2365.0,False,0
+"Drummond, Priya",UC Davis,School of Veterinary Medicine,"Pathology, Microbiology and Immunology",University of California Davis,True,2024-01-28,2026-05-10,10,2260.0,False,2
+"Ostrander, Yuki",UC Davis,College of Biological Sciences,"Neurobiology, Physiology and Behavior",University of California Davis,True,2023-08-24,2026-02-17,7,2190.0,False,0
+"Zelenko, Farah",UC Davis,College of Biological Sciences,"Neurobiology, Physiology and Behavior",University of California Davis,True,2024-05-14,2026-06-14,7,2065.0,False,0
+"Merriweather, Chiara",UC Davis,College of Agricultural and Environmental Sciences,Animal Science,University of California Davis,True,2023-11-18,2026-04-23,10,1655.0,False,0
+"Yarborough, Teodor",UC Davis,School of Veterinary Medicine,"Pathology, Microbiology and Immunology",University of California Davis,True,2023-09-02,2026-05-15,9,1475.0,False,2
+"Vanterpool, Hugo",UC Davis,College of Engineering,Biomedical Engineering,University of California Davis,True,2023-07-08,2026-06-30,5,1405.0,False,1
+"Whitcombe, Anika",UC Davis,College of Agricultural and Environmental Sciences,Animal Science,University of California Davis,True,2023-08-25,2026-05-29,5,1350.0,False,0
+"Calloway, Imani",UC Davis,College of Agricultural and Environmental Sciences,Animal Science,University of California Davis,True,2023-10-31,2026-05-20,7,1270.0,False,0
+"Fairweather, Nadia",UC Davis,School of Medicine,Cell Biology and Human Anatomy,University of California Davis,True,2023-11-02,2026-06-02,8,1265.0,False,2
+"Ingleby, Rafael",UC Davis,School of Veterinary Medicine,"Pathology, Microbiology and Immunology",University of California Davis,True,2023-12-19,2025-09-27,3,1155.0,False,0
+"Larkspur, Noor",Ext-FP,,,Larchmont Therapeutics,True,2024-05-08,2025-12-23,4,997.5,False,0
+"Brightwater, Lena",Ext-UC,,,University of California San Francisco,True,2023-08-20,2025-01-28,3,665.0,False,1
+"Copperfield, Mateo",Ext-UC,,,University of California Berkeley,True,2025-09-06,2025-09-06,1,600.0,False,0
+"Galbraith, Owen",UC Davis,College of Engineering,Chemical Engineering,University of California Davis,True,2024-04-03,2025-11-19,5,465.0,False,0
+"Jessup, Kalani",UC Davis,College of Biological Sciences,Molecular and Cellular Biology,University of California Davis,True,2024-02-03,2024-05-21,2,360.0,False,3
+"Kettering, Sofia",UC Davis,School of Medicine,Ophthalmology,University of California Davis,True,2025-02-04,2025-02-04,1,360.0,False,0

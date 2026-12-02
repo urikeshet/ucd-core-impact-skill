@@ -1,0 +1,586 @@
+order,user,group,fin_account,service,service_group,unit_price,qty,price,invoiced,ordered,accepted,completed,assigned_to,fy,is_revenue,affiliation
+EIC-100001,Abara Ezra,"Thornbury, Alma",ACCT-1000,Light-sheet session (hour),Light microscopy,70.00,4,280.00,2022-11-13,2022-10-03,2022-10-06,2022-10-14,"Pell, Corwin",2023,True,UC Davis
+EIC-100002,Abara Ezra,"Thornbury, Alma",ACCT-1000,Light-sheet session (hour),Light microscopy,70.00,3,210.00,2025-06-02,2025-04-14,2025-04-15,2025-05-03,"Ridley, Juno",2025,True,UC Davis
+EIC-100003,Delacroix Cyrus,"Thornbury, Alma",ACCT-1000,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2025-06-24,2025-05-14,2025-05-17,2025-05-25,"Pell, Corwin",2025,True,UC Davis
+EIC-100004,Abara Ezra,"Thornbury, Alma",ACCT-1000,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2022-12-31,2022-11-25,2022-11-27,2022-12-01,"Pell, Corwin",2023,True,UC Davis
+EIC-100005,Abara Ezra,"Thornbury, Alma",ACCT-1000,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2026-04-06,2026-02-16,2026-02-16,2026-03-07,"Ridley, Juno",2026,True,UC Davis
+EIC-100006,Abara Ezra,"Thornbury, Alma",ACCT-1000,Confocal imaging (hour),Light microscopy,45.00,4,180.00,2022-12-28,2022-11-22,2022-11-23,2022-11-28,"Ridley, Juno",2023,True,UC Davis
+EIC-100007,Abara Ezra,"Thornbury, Alma",ACCT-1000,Electron microscopy grid prep,Electron microscopy,120.00,4,480.00,2025-10-11,2025-08-27,2025-08-30,2025-09-11,"Pell, Corwin",2026,True,UC Davis
+EIC-100008,Delacroix Cyrus,"Thornbury, Alma",ACCT-1000,Instrument training,Training,150.00,1,150.00,2026-08-30,2026-07-11,2026-07-11,2026-07-31,"Pell, Corwin",2027,False,UC Davis
+EIC-100009,Delacroix Cyrus,"Thornbury, Alma",ACCT-1000,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2026-10-01,2026-08-22,2026-08-23,2026-09-01,"Ridley, Juno",2027,True,UC Davis
+EIC-100010,Abara Ezra,"Thornbury, Alma",ACCT-1000,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2024-02-29,2024-01-23,2024-01-26,2024-01-30,"Ridley, Juno",2024,True,UC Davis
+EIC-100011,Delacroix Cyrus,"Thornbury, Alma",ACCT-1000,Confocal imaging (hour),Light microscopy,45.00,2,90.00,2022-09-19,2022-08-02,2022-08-04,2022-08-20,"Pell, Corwin",2023,True,UC Davis
+EIC-100012,Abara Ezra,"Thornbury, Alma",ACCT-1000,Light-sheet session (hour),Light microscopy,70.00,4,280.00,2024-05-14,2024-04-04,2024-04-05,2024-04-14,"Ridley, Juno",2024,True,UC Davis
+EIC-100013,Abara Ezra,"Thornbury, Alma",ACCT-1000,Light-sheet session (hour),Light microscopy,70.00,4,280.00,2025-11-19,2025-09-27,2025-09-30,2025-10-20,"Pell, Corwin",2026,True,UC Davis
+EIC-100014,Delacroix Cyrus,"Thornbury, Alma",ACCT-1000,Light-sheet session (hour),Light microscopy,70.00,6,420.00,2023-06-21,2023-05-12,2023-05-13,2023-05-22,"Pell, Corwin",2023,True,UC Davis
+EIC-100015,Delacroix Cyrus,"Thornbury, Alma",ACCT-1000,Light-sheet session (hour),Light microscopy,70.00,2,140.00,2025-06-11,2025-05-05,2025-05-08,2025-05-12,"Pell, Corwin",2025,True,UC Davis
+EIC-100016,Abara Ezra,"Thornbury, Alma",ACCT-1000,Instrument training,Training,150.00,6,900.00,2025-08-13,2025-06-22,2025-06-24,2025-07-14,"Ridley, Juno",2026,False,UC Davis
+EIC-100017,Delacroix Cyrus,"Thornbury, Alma",ACCT-1000,Super-resolution session (hour),Super-resolution,95.00,6,570.00,2026-08-31,2026-07-28,2026-07-31,2026-08-01,"Ridley, Juno",2027,True,UC Davis
+EIC-100018,Delacroix Cyrus,"Thornbury, Alma",ACCT-1000,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2025-09-11,2025-08-08,2025-08-11,2025-08-12,"Ridley, Juno",2026,True,UC Davis
+EIC-100019,Delacroix Cyrus,"Thornbury, Alma",ACCT-1000,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2025-06-12,2025-05-05,2025-05-06,2025-05-13,"Pell, Corwin",2025,True,UC Davis
+EIC-100020,Abara Ezra,"Thornbury, Alma",ACCT-1000,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2026-10-08,2026-08-17,2026-08-19,2026-09-08,"Pell, Corwin",2027,True,UC Davis
+EIC-100021,Abara Ezra,"Thornbury, Alma",ACCT-1000,Confocal imaging (hour),Light microscopy,45.00,3,135.00,2026-06-30,2026-05-24,2026-05-24,2026-05-31,"Ridley, Juno",2026,True,UC Davis
+EIC-100022,Delacroix Cyrus,"Thornbury, Alma",ACCT-1000,Confocal imaging (hour),Light microscopy,45.00,3,135.00,2023-07-19,2023-06-08,2023-06-08,2023-06-19,"Ridley, Juno",2023,True,UC Davis
+EIC-100023,Abara Ezra,"Thornbury, Alma",ACCT-1000,Confocal imaging (hour),Light microscopy,45.00,6,270.00,2025-08-29,2025-07-20,2025-07-20,2025-07-30,"Pell, Corwin",2026,True,UC Davis
+EIC-100024,Abara Ezra,"Thornbury, Alma",ACCT-1000,Instrument training,Training,150.00,4,600.00,2024-11-20,2024-10-15,2024-10-18,2024-10-21,"Ridley, Juno",2025,True,UC Davis
+EIC-100025,Abara Ezra,"Thornbury, Alma",ACCT-1000,Image analysis consult (hour),Analysis,60.00,4,240.00,2023-09-10,2023-07-28,2023-07-28,2023-08-11,"Ridley, Juno",2024,True,UC Davis
+EIC-100026,Delacroix Cyrus,"Thornbury, Alma",ACCT-1000,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2025-03-15,2025-01-29,2025-01-29,2025-02-13,"Ridley, Juno",2025,True,UC Davis
+EIC-100027,Abara Ezra,"Thornbury, Alma",ACCT-1000,Electron microscopy grid prep,Electron microscopy,120.00,6,720.00,2023-04-07,2023-02-27,2023-02-28,2023-03-08,"Pell, Corwin",2023,True,UC Davis
+EIC-100028,Abara Ezra,"Thornbury, Alma",ACCT-1000,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2026-09-23,2026-08-02,2026-08-04,2026-08-24,"Pell, Corwin",2027,True,UC Davis
+EIC-100029,Delacroix Cyrus,"Thornbury, Alma",ACCT-1000,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2023-04-19,2023-03-08,2023-03-08,2023-03-20,"Pell, Corwin",2023,True,UC Davis
+EIC-100030,Delacroix Cyrus,"Thornbury, Alma",ACCT-1000,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2024-09-12,2024-08-02,2024-08-03,2024-08-13,"Pell, Corwin",2025,True,UC Davis
+EIC-100031,Abara Ezra,"Thornbury, Alma",ACCT-1000,Instrument training,Training,150.00,3,450.00,2026-04-14,2026-03-06,2026-03-06,2026-03-15,"Ridley, Juno",2026,True,UC Davis
+EIC-100032,Abara Ezra,"Thornbury, Alma",ACCT-1000,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2023-11-15,2023-10-04,2023-10-04,2023-10-16,"Pell, Corwin",2024,True,UC Davis
+EIC-100033,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Instrument training,Training,150.00,6,900.00,2025-11-12,2025-10-09,2025-10-11,2025-10-13,"Pell, Corwin",2026,False,UC Davis
+EIC-100034,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Light-sheet session (hour),Light microscopy,70.00,3,210.00,2023-05-02,2023-04-02,2023-04-02,2023-04-02,"Pell, Corwin",2023,True,UC Davis
+EIC-100035,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2024-09-26,2024-08-22,2024-08-22,2024-08-27,"Pell, Corwin",2025,True,UC Davis
+EIC-100036,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2025-05-10,2025-03-26,2025-03-29,2025-04-10,"Pell, Corwin",2025,True,UC Davis
+EIC-100037,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Light-sheet session (hour),Light microscopy,70.00,2,140.00,2023-10-03,2023-09-03,2023-09-03,2023-09-03,"Ridley, Juno",2024,True,UC Davis
+EIC-100038,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Super-resolution session (hour),Super-resolution,95.00,2,190.00,2025-01-12,2024-12-05,2024-12-06,2024-12-13,"Ridley, Juno",2025,True,UC Davis
+EIC-100039,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Image analysis consult (hour),Analysis,60.00,2,120.00,2024-05-09,2024-04-06,2024-04-06,2024-04-09,"Ridley, Juno",2024,True,UC Davis
+EIC-100040,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Light-sheet session (hour),Light microscopy,70.00,2,140.00,2024-03-26,2024-02-19,2024-02-21,2024-02-25,"Pell, Corwin",2024,True,UC Davis
+EIC-100041,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Electron microscopy grid prep,Electron microscopy,120.00,6,720.00,2026-11-08,2026-10-04,2026-10-05,2026-10-09,"Ridley, Juno",2027,True,UC Davis
+EIC-100042,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Confocal imaging (hour),Light microscopy,45.00,4,180.00,2024-02-27,2024-01-23,2024-01-24,2024-01-28,"Ridley, Juno",2024,True,UC Davis
+EIC-100043,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Instrument training,Training,150.00,1,150.00,2024-01-06,2023-12-01,2023-12-04,2023-12-07,"Ridley, Juno",2024,False,UC Davis
+EIC-100044,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Instrument training,Training,150.00,3,450.00,2023-06-03,2023-04-29,2023-04-30,2023-05-04,"Ridley, Juno",2023,False,UC Davis
+EIC-100045,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2023-04-13,2023-03-03,2023-03-03,2023-03-14,"Pell, Corwin",2023,True,UC Davis
+EIC-100046,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Electron microscopy grid prep,Electron microscopy,120.00,6,720.00,2025-11-06,2025-09-25,2025-09-27,2025-10-07,"Pell, Corwin",2026,True,UC Davis
+EIC-100047,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Electron microscopy grid prep,Electron microscopy,120.00,3,360.00,2026-07-05,2026-05-16,2026-05-18,2026-06-05,"Ridley, Juno",2026,True,UC Davis
+EIC-100048,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2026-10-08,2026-09-07,2026-09-07,2026-09-08,"Pell, Corwin",2027,True,UC Davis
+EIC-100049,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2026-09-02,2026-07-22,2026-07-24,2026-08-03,"Pell, Corwin",2027,True,UC Davis
+EIC-100050,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Image analysis consult (hour),Analysis,60.00,1,60.00,2024-04-14,2024-03-05,2024-03-05,2024-03-15,"Ridley, Juno",2024,True,UC Davis
+EIC-100051,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Light-sheet session (hour),Light microscopy,70.00,6,420.00,2025-12-15,2025-10-29,2025-10-31,2025-11-15,"Ridley, Juno",2026,True,UC Davis
+EIC-100052,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Image analysis consult (hour),Analysis,60.00,3,180.00,2026-11-20,2026-10-07,2026-10-07,2026-10-21,"Ridley, Juno",2027,True,UC Davis
+EIC-100053,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Image analysis consult (hour),Analysis,60.00,2,120.00,2025-06-07,2025-04-23,2025-04-25,2025-05-08,"Pell, Corwin",2025,True,UC Davis
+EIC-100054,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Electron microscopy grid prep,Electron microscopy,120.00,6,720.00,2023-06-01,2023-04-30,2023-05-01,2023-05-02,"Ridley, Juno",2023,True,UC Davis
+EIC-100055,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Super-resolution session (hour),Super-resolution,95.00,2,190.00,2024-10-23,2024-09-02,2024-09-04,2024-09-23,"Pell, Corwin",2025,True,UC Davis
+EIC-100056,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2022-11-10,2022-09-24,2022-09-25,2022-10-11,"Pell, Corwin",2023,True,UC Davis
+EIC-100057,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2026-09-14,2026-08-10,2026-08-12,2026-08-15,"Pell, Corwin",2027,True,UC Davis
+EIC-100058,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2023-06-14,2023-05-03,2023-05-04,2023-05-15,"Pell, Corwin",2023,True,UC Davis
+EIC-100059,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Instrument training,Training,150.00,4,600.00,2024-05-23,2024-04-20,2024-04-21,2024-04-23,"Ridley, Juno",2024,True,UC Davis
+EIC-100060,Jablonski Ilya,"Arkwright, Delphine",ACCT-1001,Image analysis consult (hour),Analysis,60.00,1,60.00,2024-08-02,2024-06-25,2024-06-27,2024-07-03,"Pell, Corwin",2025,True,UC Davis
+EIC-100061,Ilunga Fen,"Baskerville, Tomas",ACCT-1002,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2023-10-06,2023-09-03,2023-09-05,2023-09-06,"Pell, Corwin",2024,True,UC Davis
+EIC-100062,Ilunga Fen,"Baskerville, Tomas",ACCT-1002,Instrument training,Training,150.00,1,150.00,2024-07-02,2024-05-28,2024-05-29,2024-06-02,"Pell, Corwin",2024,False,UC Davis
+EIC-100063,Ilunga Fen,"Baskerville, Tomas",ACCT-1002,Image analysis consult (hour),Analysis,60.00,4,240.00,2024-10-06,2024-08-21,2024-08-24,2024-09-06,"Ridley, Juno",2025,True,UC Davis
+EIC-100064,Ilunga Fen,"Baskerville, Tomas",ACCT-1002,Instrument training,Training,150.00,1,150.00,2025-12-06,2025-10-16,2025-10-18,2025-11-06,"Pell, Corwin",2026,False,UC Davis
+EIC-100065,Oyelaran Pax,"Baskerville, Tomas",ACCT-1002,Image analysis consult (hour),Analysis,60.00,3,180.00,2024-04-08,2024-02-24,2024-02-25,2024-03-09,"Ridley, Juno",2024,True,UC Davis
+EIC-100066,Oyelaran Pax,"Baskerville, Tomas",ACCT-1002,Super-resolution session (hour),Super-resolution,95.00,4,380.00,2024-06-28,2024-05-09,2024-05-10,2024-05-29,"Pell, Corwin",2024,True,UC Davis
+EIC-100067,Ilunga Fen,"Baskerville, Tomas",ACCT-1002,Light-sheet session (hour),Light microscopy,70.00,2,140.00,2026-11-11,2026-10-02,2026-10-05,2026-10-12,"Ridley, Juno",2027,True,UC Davis
+EIC-100068,Ilunga Fen,"Baskerville, Tomas",ACCT-1002,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2026-05-16,2026-04-14,2026-04-16,2026-04-16,"Ridley, Juno",2026,True,UC Davis
+EIC-100069,Oyelaran Pax,"Baskerville, Tomas",ACCT-1002,Electron microscopy grid prep,Electron microscopy,120.00,6,720.00,2022-11-30,2022-10-27,2022-10-29,2022-10-31,"Ridley, Juno",2023,True,UC Davis
+EIC-100070,Oyelaran Pax,"Baskerville, Tomas",ACCT-1002,Instrument training,Training,150.00,3,450.00,2023-01-03,2022-12-02,2022-12-04,2022-12-04,"Pell, Corwin",2023,True,UC Davis
+EIC-100071,Ilunga Fen,"Baskerville, Tomas",ACCT-1002,Instrument training,Training,150.00,3,450.00,2023-10-08,2023-09-02,2023-09-03,2023-09-08,"Ridley, Juno",2024,False,UC Davis
+EIC-100072,Oyelaran Pax,"Baskerville, Tomas",ACCT-1002,Image analysis consult (hour),Analysis,60.00,4,240.00,2023-01-31,2022-12-15,2022-12-16,2023-01-01,"Ridley, Juno",2023,True,UC Davis
+EIC-100073,Oyelaran Pax,"Baskerville, Tomas",ACCT-1002,Image analysis consult (hour),Analysis,60.00,1,60.00,2023-09-15,2023-08-15,2023-08-15,2023-08-16,"Pell, Corwin",2024,True,UC Davis
+EIC-100074,Oyelaran Pax,"Baskerville, Tomas",ACCT-1002,Confocal imaging (hour),Light microscopy,45.00,2,90.00,2023-08-10,2023-06-26,2023-06-29,2023-07-11,"Pell, Corwin",2024,True,UC Davis
+EIC-100075,Ilunga Fen,"Baskerville, Tomas",ACCT-1002,Image analysis consult (hour),Analysis,60.00,2,120.00,2025-03-08,2025-01-26,2025-01-27,2025-02-06,"Ridley, Juno",2025,True,UC Davis
+EIC-100076,Ilunga Fen,"Baskerville, Tomas",ACCT-1002,Super-resolution session (hour),Super-resolution,95.00,2,190.00,2023-09-12,2023-07-23,2023-07-24,2023-08-13,"Ridley, Juno",2024,True,UC Davis
+EIC-100077,Oyelaran Pax,"Baskerville, Tomas",ACCT-1002,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2022-10-15,2022-08-26,2022-08-27,2022-09-15,"Pell, Corwin",2023,True,UC Davis
+EIC-100078,Ilunga Fen,"Baskerville, Tomas",ACCT-1002,Image analysis consult (hour),Analysis,60.00,1,60.00,2023-08-18,2023-07-16,2023-07-16,2023-07-19,"Ridley, Juno",2024,True,UC Davis
+EIC-100079,Ilunga Fen,"Baskerville, Tomas",ACCT-1002,Instrument training,Training,150.00,2,300.00,2023-10-30,2023-09-18,2023-09-20,2023-09-30,"Pell, Corwin",2024,False,UC Davis
+EIC-100080,Ilunga Fen,"Baskerville, Tomas",ACCT-1002,Super-resolution session (hour),Super-resolution,95.00,4,380.00,2023-07-15,2023-06-01,2023-06-03,2023-06-15,"Ridley, Juno",2023,True,UC Davis
+EIC-100081,Oyelaran Pax,"Baskerville, Tomas",ACCT-1002,Light-sheet session (hour),Light microscopy,70.00,4,280.00,2023-02-21,2023-01-18,2023-01-21,2023-01-22,"Pell, Corwin",2023,True,UC Davis
+EIC-100082,Oyelaran Pax,"Baskerville, Tomas",ACCT-1002,Confocal imaging (hour),Light microscopy,45.00,2,90.00,2025-10-15,2025-08-25,2025-08-28,2025-09-15,"Pell, Corwin",2026,True,UC Davis
+EIC-100083,Oyelaran Pax,"Baskerville, Tomas",ACCT-1002,Confocal imaging (hour),Light microscopy,45.00,2,90.00,2024-10-06,2024-09-04,2024-09-04,2024-09-06,"Ridley, Juno",2025,True,UC Davis
+EIC-100084,Oyelaran Pax,"Baskerville, Tomas",ACCT-1002,Light-sheet session (hour),Light microscopy,70.00,6,420.00,2023-09-20,2023-08-16,2023-08-18,2023-08-21,"Pell, Corwin",2024,True,UC Davis
+EIC-100085,Ilunga Fen,"Baskerville, Tomas",ACCT-1002,Electron microscopy grid prep,Electron microscopy,120.00,3,360.00,2026-06-25,2026-05-08,2026-05-10,2026-05-26,"Ridley, Juno",2026,True,UC Davis
+EIC-100086,Lachance Nils,"Calloway, Imani",ACCT-1003,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2023-01-31,2022-12-21,2022-12-22,2023-01-01,"Ridley, Juno",2023,True,UC Davis
+EIC-100087,Lachance Nils,"Calloway, Imani",ACCT-1003,Light-sheet session (hour),Light microscopy,70.00,6,420.00,2024-05-08,2024-03-27,2024-03-30,2024-04-08,"Pell, Corwin",2024,True,UC Davis
+EIC-100088,Fennimore Hana,"Calloway, Imani",ACCT-1003,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2025-10-29,2025-09-23,2025-09-26,2025-09-29,"Ridley, Juno",2026,True,UC Davis
+EIC-100089,Fennimore Hana,"Calloway, Imani",ACCT-1003,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2026-05-31,2026-04-17,2026-04-19,2026-05-01,"Ridley, Juno",2026,True,UC Davis
+EIC-100090,Fennimore Hana,"Calloway, Imani",ACCT-1003,Super-resolution session (hour),Super-resolution,95.00,2,190.00,2025-01-19,2024-12-11,2024-12-12,2024-12-20,"Pell, Corwin",2025,True,UC Davis
+EIC-100091,Lachance Nils,"Calloway, Imani",ACCT-1003,Super-resolution session (hour),Super-resolution,95.00,6,570.00,2022-10-27,2022-09-25,2022-09-26,2022-09-27,"Pell, Corwin",2023,True,UC Davis
+EIC-100092,Lachance Nils,"Calloway, Imani",ACCT-1003,Instrument training,Training,150.00,1,150.00,2023-01-01,2022-11-21,2022-11-23,2022-12-02,"Ridley, Juno",2023,False,UC Davis
+EIC-100093,Brandvold Ilya,"Calloway, Imani",ACCT-1003,Instrument training,Training,150.00,2,300.00,2022-08-18,2022-07-11,2022-07-13,2022-07-19,"Pell, Corwin",2023,False,UC Davis
+EIC-100094,Lachance Nils,"Calloway, Imani",ACCT-1003,Electron microscopy grid prep,Electron microscopy,120.00,4,480.00,2026-09-22,2026-08-08,2026-08-11,2026-08-23,"Pell, Corwin",2027,True,UC Davis
+EIC-100095,Brandvold Ilya,"Calloway, Imani",ACCT-1003,Light-sheet session (hour),Light microscopy,70.00,3,210.00,2026-04-19,2026-03-02,2026-03-05,2026-03-20,"Pell, Corwin",2026,True,UC Davis
+EIC-100096,Brandvold Ilya,"Calloway, Imani",ACCT-1003,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2023-11-30,2023-10-10,2023-10-13,2023-10-31,"Ridley, Juno",2024,True,UC Davis
+EIC-100097,Fennimore Hana,"Calloway, Imani",ACCT-1003,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2026-06-19,2026-05-15,2026-05-16,2026-05-20,"Pell, Corwin",2026,True,UC Davis
+EIC-100098,Lachance Nils,"Calloway, Imani",ACCT-1003,Instrument training,Training,150.00,3,450.00,2023-09-23,2023-08-04,2023-08-07,2023-08-24,"Pell, Corwin",2024,False,UC Davis
+EIC-100099,Oyelaran Lior,"Drummond, Priya",ACCT-1004,Image analysis consult (hour),Analysis,60.00,6,360.00,2022-09-23,2022-08-06,2022-08-07,2022-08-24,"Ridley, Juno",2023,True,UC Davis
+EIC-100100,Oyelaran Lior,"Drummond, Priya",ACCT-1004,Image analysis consult (hour),Analysis,60.00,1,60.00,2026-05-21,2026-04-12,2026-04-15,2026-04-21,"Ridley, Juno",2026,True,UC Davis
+EIC-100101,Oyelaran Lior,"Drummond, Priya",ACCT-1004,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2025-07-16,2025-06-04,2025-06-06,2025-06-16,"Pell, Corwin",2025,True,UC Davis
+EIC-100102,Oyelaran Lior,"Drummond, Priya",ACCT-1004,Image analysis consult (hour),Analysis,60.00,1,60.00,2023-03-25,2023-02-15,2023-02-16,2023-02-23,"Pell, Corwin",2023,True,UC Davis
+EIC-100103,Oyelaran Lior,"Drummond, Priya",ACCT-1004,Image analysis consult (hour),Analysis,60.00,6,360.00,2025-10-31,2025-09-26,2025-09-29,2025-10-01,"Ridley, Juno",2026,True,UC Davis
+EIC-100104,Oyelaran Lior,"Drummond, Priya",ACCT-1004,Image analysis consult (hour),Analysis,60.00,2,120.00,2024-02-27,2024-01-12,2024-01-13,2024-01-28,"Ridley, Juno",2024,True,UC Davis
+EIC-100105,Oyelaran Lior,"Drummond, Priya",ACCT-1004,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2026-06-09,2026-05-08,2026-05-08,2026-05-10,"Ridley, Juno",2026,True,UC Davis
+EIC-100106,Oyelaran Lior,"Drummond, Priya",ACCT-1004,Electron microscopy grid prep,Electron microscopy,120.00,4,480.00,2025-08-17,2025-07-10,2025-07-11,2025-07-18,"Ridley, Juno",2026,True,UC Davis
+EIC-100107,Oyelaran Lior,"Drummond, Priya",ACCT-1004,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2022-09-02,2022-07-17,2022-07-19,2022-08-03,"Ridley, Juno",2023,True,UC Davis
+EIC-100108,Oyelaran Lior,"Drummond, Priya",ACCT-1004,Instrument training,Training,150.00,4,600.00,2023-08-31,2023-07-09,2023-07-12,2023-08-01,"Pell, Corwin",2024,False,UC Davis
+EIC-100109,Oyelaran Lior,"Drummond, Priya",ACCT-1004,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2024-08-09,2024-06-29,2024-06-30,2024-07-10,"Pell, Corwin",2025,True,UC Davis
+EIC-100110,Oyelaran Lior,"Drummond, Priya",ACCT-1004,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2022-08-20,2022-07-03,2022-07-04,2022-07-21,"Pell, Corwin",2023,True,UC Davis
+EIC-100111,Oyelaran Lior,"Drummond, Priya",ACCT-1004,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2025-06-14,2025-05-02,2025-05-03,2025-05-15,"Pell, Corwin",2025,True,UC Davis
+EIC-100112,Oyelaran Lior,"Drummond, Priya",ACCT-1004,Electron microscopy grid prep,Electron microscopy,120.00,6,720.00,2025-06-09,2025-04-29,2025-05-01,2025-05-10,"Pell, Corwin",2025,True,UC Davis
+EIC-100113,Oyelaran Lior,"Drummond, Priya",ACCT-1004,Light-sheet session (hour),Light microscopy,70.00,2,140.00,2023-05-09,2023-03-31,2023-04-01,2023-04-09,"Pell, Corwin",2023,True,UC Davis
+EIC-100114,Oyelaran Lior,"Drummond, Priya",ACCT-1004,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2024-11-04,2024-10-01,2024-10-01,2024-10-05,"Ridley, Juno",2025,True,UC Davis
+EIC-100115,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Confocal imaging (hour),Light microscopy,45.00,4,180.00,2026-05-28,2026-04-22,2026-04-25,2026-04-28,"Pell, Corwin",2026,True,UC Davis
+EIC-100116,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2022-10-10,2022-08-30,2022-09-02,2022-09-10,"Pell, Corwin",2023,True,UC Davis
+EIC-100117,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Super-resolution session (hour),Super-resolution,95.00,4,380.00,2025-05-17,2025-04-11,2025-04-14,2025-04-17,"Ridley, Juno",2025,True,UC Davis
+EIC-100118,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Instrument training,Training,150.00,1,150.00,2024-09-19,2024-08-14,2024-08-14,2024-08-20,"Pell, Corwin",2025,True,UC Davis
+EIC-100119,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2024-05-04,2024-03-27,2024-03-29,2024-04-04,"Ridley, Juno",2024,True,UC Davis
+EIC-100120,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2026-07-02,2026-05-30,2026-05-30,2026-06-02,"Ridley, Juno",2026,True,UC Davis
+EIC-100121,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Electron microscopy grid prep,Electron microscopy,120.00,4,480.00,2025-07-04,2025-05-30,2025-05-31,2025-06-04,"Pell, Corwin",2025,True,UC Davis
+EIC-100122,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Super-resolution session (hour),Super-resolution,95.00,2,190.00,2024-09-05,2024-07-18,2024-07-19,2024-08-06,"Pell, Corwin",2025,True,UC Davis
+EIC-100123,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Image analysis consult (hour),Analysis,60.00,2,120.00,2025-09-22,2025-08-12,2025-08-13,2025-08-23,"Ridley, Juno",2026,True,UC Davis
+EIC-100124,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Confocal imaging (hour),Light microscopy,45.00,2,90.00,2023-05-20,2023-04-10,2023-04-10,2023-04-20,"Ridley, Juno",2023,True,UC Davis
+EIC-100125,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Confocal imaging (hour),Light microscopy,45.00,4,180.00,2025-06-04,2025-04-25,2025-04-27,2025-05-05,"Pell, Corwin",2025,True,UC Davis
+EIC-100126,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Super-resolution session (hour),Super-resolution,95.00,4,380.00,2026-08-30,2026-07-15,2026-07-18,2026-07-31,"Ridley, Juno",2027,True,UC Davis
+EIC-100127,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2025-05-02,2025-03-14,2025-03-15,2025-04-02,"Ridley, Juno",2025,True,UC Davis
+EIC-100128,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Light-sheet session (hour),Light microscopy,70.00,6,420.00,2024-06-18,2024-05-11,2024-05-12,2024-05-19,"Ridley, Juno",2024,True,UC Davis
+EIC-100129,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2023-01-29,2022-12-25,2022-12-26,2022-12-30,"Pell, Corwin",2023,True,UC Davis
+EIC-100130,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2026-06-14,2026-04-27,2026-04-27,2026-05-15,"Pell, Corwin",2026,True,UC Davis
+EIC-100131,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Image analysis consult (hour),Analysis,60.00,2,120.00,2022-09-16,2022-07-31,2022-08-03,2022-08-17,"Ridley, Juno",2023,True,UC Davis
+EIC-100132,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Light-sheet session (hour),Light microscopy,70.00,3,210.00,2026-01-11,2025-12-02,2025-12-05,2025-12-12,"Ridley, Juno",2026,True,UC Davis
+EIC-100133,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2026-11-02,2026-09-17,2026-09-20,2026-10-03,"Ridley, Juno",2027,True,UC Davis
+EIC-100134,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Confocal imaging (hour),Light microscopy,45.00,6,270.00,2023-03-12,2023-01-19,2023-01-22,2023-02-10,"Pell, Corwin",2023,True,UC Davis
+EIC-100135,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Instrument training,Training,150.00,6,900.00,2024-07-13,2024-06-06,2024-06-06,2024-06-13,"Pell, Corwin",2024,True,UC Davis
+EIC-100136,Esterhuizen Bo,"Easterbrook, Felix",ACCT-1005,Image analysis consult (hour),Analysis,60.00,1,60.00,2025-03-03,2025-01-12,2025-01-14,2025-02-01,"Pell, Corwin",2025,True,UC Davis
+EIC-100137,Cisneros-Lau Cyrus,"Fairweather, Nadia",ACCT-1006,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2024-09-21,2024-08-21,2024-08-21,2024-08-22,"Ridley, Juno",2025,True,UC Davis
+EIC-100138,Cisneros-Lau Cyrus,"Fairweather, Nadia",ACCT-1006,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2025-03-19,2025-01-27,2025-01-29,2025-02-17,"Ridley, Juno",2025,True,UC Davis
+EIC-100139,Cisneros-Lau Cyrus,"Fairweather, Nadia",ACCT-1006,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2023-05-07,2023-03-22,2023-03-23,2023-04-07,"Ridley, Juno",2023,True,UC Davis
+EIC-100140,Cisneros-Lau Cyrus,"Fairweather, Nadia",ACCT-1006,Light-sheet session (hour),Light microscopy,70.00,2,140.00,2023-12-02,2023-10-18,2023-10-20,2023-11-02,"Pell, Corwin",2024,True,UC Davis
+EIC-100141,Fennimore Gil,"Fairweather, Nadia",ACCT-1006,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2023-03-30,2023-02-25,2023-02-25,2023-02-28,"Ridley, Juno",2023,True,UC Davis
+EIC-100142,Cisneros-Lau Cyrus,"Fairweather, Nadia",ACCT-1006,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2023-05-15,2023-04-01,2023-04-01,2023-04-15,"Ridley, Juno",2023,True,UC Davis
+EIC-100143,Fennimore Gil,"Fairweather, Nadia",ACCT-1006,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2025-07-01,2025-05-14,2025-05-16,2025-06-01,"Ridley, Juno",2025,True,UC Davis
+EIC-100144,Fennimore Gil,"Fairweather, Nadia",ACCT-1006,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2024-03-20,2024-02-08,2024-02-11,2024-02-19,"Ridley, Juno",2024,True,UC Davis
+EIC-100145,Fennimore Gil,"Fairweather, Nadia",ACCT-1006,Instrument training,Training,150.00,1,150.00,2026-12-03,2026-10-16,2026-10-16,2026-11-03,"Pell, Corwin",2027,False,UC Davis
+EIC-100146,Fennimore Gil,"Fairweather, Nadia",ACCT-1006,Confocal imaging (hour),Light microscopy,45.00,3,135.00,2024-01-19,2023-12-03,2023-12-04,2023-12-20,"Ridley, Juno",2024,True,UC Davis
+EIC-100147,Fennimore Gil,"Fairweather, Nadia",ACCT-1006,Super-resolution session (hour),Super-resolution,95.00,6,570.00,2026-07-02,2026-05-17,2026-05-17,2026-06-02,"Pell, Corwin",2026,True,UC Davis
+EIC-100148,Fennimore Gil,"Fairweather, Nadia",ACCT-1006,Confocal imaging (hour),Light microscopy,45.00,2,90.00,2024-09-21,2024-08-15,2024-08-18,2024-08-22,"Ridley, Juno",2025,True,UC Davis
+EIC-100149,Oyelaran Kai,"Galbraith, Owen",ACCT-1007,Image analysis consult (hour),Analysis,60.00,1,60.00,2025-12-19,2025-10-31,2025-11-02,2025-11-19,"Pell, Corwin",2026,True,UC Davis
+EIC-100150,Pradhan Mina,"Galbraith, Owen",ACCT-1007,Light-sheet session (hour),Light microscopy,70.00,6,420.00,2023-03-16,2023-01-25,2023-01-25,2023-02-14,"Ridley, Juno",2023,True,UC Davis
+EIC-100151,Ilunga Jude,"Galbraith, Owen",ACCT-1007,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2025-06-16,2025-05-09,2025-05-10,2025-05-17,"Pell, Corwin",2025,True,UC Davis
+EIC-100152,Pradhan Mina,"Galbraith, Owen",ACCT-1007,Electron microscopy grid prep,Electron microscopy,120.00,4,480.00,2026-09-07,2026-08-05,2026-08-05,2026-08-08,"Pell, Corwin",2027,True,UC Davis
+EIC-100153,Oyelaran Kai,"Galbraith, Owen",ACCT-1007,Image analysis consult (hour),Analysis,60.00,1,60.00,2025-04-19,2025-02-25,2025-02-28,2025-03-20,"Ridley, Juno",2025,True,UC Davis
+EIC-100154,Oyelaran Kai,"Galbraith, Owen",ACCT-1007,Image analysis consult (hour),Analysis,60.00,1,60.00,2024-05-03,2024-03-31,2024-04-02,2024-04-03,"Ridley, Juno",2024,True,UC Davis
+EIC-100155,Pradhan Mina,"Galbraith, Owen",ACCT-1007,Super-resolution session (hour),Super-resolution,95.00,2,190.00,2024-07-13,2024-05-27,2024-05-27,2024-06-13,"Pell, Corwin",2024,True,UC Davis
+EIC-100156,Ilunga Jude,"Galbraith, Owen",ACCT-1007,Light-sheet session (hour),Light microscopy,70.00,2,140.00,2023-03-03,2023-01-11,2023-01-14,2023-02-01,"Ridley, Juno",2023,True,UC Davis
+EIC-100157,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Super-resolution session (hour),Super-resolution,95.00,4,380.00,2024-03-31,2024-02-10,2024-02-13,2024-03-01,"Pell, Corwin",2024,True,UC Davis
+EIC-100158,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2023-08-05,2023-06-19,2023-06-22,2023-07-06,"Ridley, Juno",2024,True,UC Davis
+EIC-100159,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Image analysis consult (hour),Analysis,60.00,6,360.00,2024-11-23,2024-10-11,2024-10-12,2024-10-24,"Ridley, Juno",2025,True,UC Davis
+EIC-100160,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Light-sheet session (hour),Light microscopy,70.00,3,210.00,2025-08-17,2025-07-10,2025-07-10,2025-07-18,"Pell, Corwin",2026,True,UC Davis
+EIC-100161,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Super-resolution session (hour),Super-resolution,95.00,2,190.00,2026-06-29,2026-05-19,2026-05-21,2026-05-30,"Pell, Corwin",2026,True,UC Davis
+EIC-100162,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2023-12-26,2023-11-15,2023-11-17,2023-11-26,"Ridley, Juno",2024,True,UC Davis
+EIC-100163,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Super-resolution session (hour),Super-resolution,95.00,4,380.00,2026-11-27,2026-10-23,2026-10-26,2026-10-28,"Pell, Corwin",2027,True,UC Davis
+EIC-100164,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Confocal imaging (hour),Light microscopy,45.00,3,135.00,2026-12-15,2026-10-31,2026-10-31,2026-11-15,"Ridley, Juno",2027,True,UC Davis
+EIC-100165,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Light-sheet session (hour),Light microscopy,70.00,2,140.00,2026-07-23,2026-06-05,2026-06-05,2026-06-23,"Pell, Corwin",2026,True,UC Davis
+EIC-100166,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Electron microscopy grid prep,Electron microscopy,120.00,3,360.00,2024-01-20,2023-12-12,2023-12-15,2023-12-21,"Ridley, Juno",2024,True,UC Davis
+EIC-100167,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Confocal imaging (hour),Light microscopy,45.00,3,135.00,2023-09-13,2023-08-04,2023-08-05,2023-08-14,"Ridley, Juno",2024,True,UC Davis
+EIC-100168,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Instrument training,Training,150.00,3,450.00,2026-08-21,2026-07-11,2026-07-13,2026-07-22,"Ridley, Juno",2027,True,UC Davis
+EIC-100169,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Confocal imaging (hour),Light microscopy,45.00,4,180.00,2026-04-14,2026-03-06,2026-03-07,2026-03-15,"Pell, Corwin",2026,True,UC Davis
+EIC-100170,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Light-sheet session (hour),Light microscopy,70.00,2,140.00,2024-01-16,2023-12-16,2023-12-16,2023-12-17,"Ridley, Juno",2024,True,UC Davis
+EIC-100171,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2026-04-29,2026-03-18,2026-03-18,2026-03-30,"Ridley, Juno",2026,True,UC Davis
+EIC-100172,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Instrument training,Training,150.00,6,900.00,2024-09-23,2024-08-15,2024-08-16,2024-08-24,"Pell, Corwin",2025,False,UC Davis
+EIC-100173,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Electron microscopy grid prep,Electron microscopy,120.00,3,360.00,2025-01-30,2024-12-27,2024-12-28,2024-12-31,"Ridley, Juno",2025,True,UC Davis
+EIC-100174,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Electron microscopy grid prep,Electron microscopy,120.00,4,480.00,2024-11-03,2024-09-13,2024-09-14,2024-10-04,"Ridley, Juno",2025,True,UC Davis
+EIC-100175,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Instrument training,Training,150.00,2,300.00,2023-06-23,2023-05-18,2023-05-20,2023-05-24,"Ridley, Juno",2023,True,UC Davis
+EIC-100176,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2026-03-23,2026-02-06,2026-02-09,2026-02-21,"Pell, Corwin",2026,True,UC Davis
+EIC-100177,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Instrument training,Training,150.00,1,150.00,2022-10-08,2022-08-20,2022-08-21,2022-09-08,"Pell, Corwin",2023,True,UC Davis
+EIC-100178,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2025-10-02,2025-08-13,2025-08-14,2025-09-02,"Pell, Corwin",2026,True,UC Davis
+EIC-100179,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2026-09-14,2026-08-04,2026-08-05,2026-08-15,"Ridley, Juno",2027,True,UC Davis
+EIC-100180,Lachance Hana,"Hollingsworth, Mei",ACCT-1008,Instrument training,Training,150.00,1,150.00,2026-05-12,2026-04-08,2026-04-09,2026-04-12,"Ridley, Juno",2026,False,UC Davis
+EIC-100181,Pradhan Oona,"Ingleby, Rafael",ACCT-1009,Instrument training,Training,150.00,2,300.00,2025-08-22,2025-07-12,2025-07-14,2025-07-23,"Pell, Corwin",2026,False,UC Davis
+EIC-100182,Pradhan Oona,"Ingleby, Rafael",ACCT-1009,Light-sheet session (hour),Light microscopy,70.00,2,140.00,2023-03-10,2023-02-05,2023-02-07,2023-02-08,"Ridley, Juno",2023,True,UC Davis
+EIC-100183,Pradhan Oona,"Ingleby, Rafael",ACCT-1009,Image analysis consult (hour),Analysis,60.00,3,180.00,2026-11-04,2026-09-18,2026-09-21,2026-10-05,"Ridley, Juno",2027,True,UC Davis
+EIC-100184,Pradhan Oona,"Ingleby, Rafael",ACCT-1009,Confocal imaging (hour),Light microscopy,45.00,3,135.00,2024-01-18,2023-11-30,2023-12-02,2023-12-19,"Ridley, Juno",2024,True,UC Davis
+EIC-100185,Pradhan Oona,"Ingleby, Rafael",ACCT-1009,Image analysis consult (hour),Analysis,60.00,2,120.00,2025-09-18,2025-08-13,2025-08-16,2025-08-19,"Pell, Corwin",2026,True,UC Davis
+EIC-100186,Pradhan Oona,"Ingleby, Rafael",ACCT-1009,Instrument training,Training,150.00,6,900.00,2025-01-15,2024-12-02,2024-12-04,2024-12-16,"Pell, Corwin",2025,False,UC Davis
+EIC-100187,Pradhan Oona,"Ingleby, Rafael",ACCT-1009,Confocal imaging (hour),Light microscopy,45.00,3,135.00,2026-09-11,2026-07-30,2026-08-02,2026-08-12,"Pell, Corwin",2027,True,UC Davis
+EIC-100188,Pradhan Oona,"Ingleby, Rafael",ACCT-1009,Instrument training,Training,150.00,6,900.00,2025-10-27,2025-09-17,2025-09-18,2025-09-27,"Ridley, Juno",2026,True,UC Davis
+EIC-100189,Fennimore Ada,"Jessup, Kalani",ACCT-1010,Image analysis consult (hour),Analysis,60.00,1,60.00,2024-03-04,2024-01-16,2024-01-16,2024-02-03,"Ridley, Juno",2024,True,UC Davis
+EIC-100190,Fennimore Fen,"Jessup, Kalani",ACCT-1010,Instrument training,Training,150.00,2,300.00,2024-06-20,2024-05-05,2024-05-06,2024-05-21,"Ridley, Juno",2024,True,UC Davis
+EIC-100191,Fennimore Fen,"Jessup, Kalani",ACCT-1010,Instrument training,Training,150.00,3,450.00,2023-10-25,2023-09-23,2023-09-23,2023-09-25,"Pell, Corwin",2024,False,UC Davis
+EIC-100192,Ilunga Gil,"Kettering, Sofia",ACCT-1011,Image analysis consult (hour),Analysis,60.00,6,360.00,2025-03-06,2025-01-15,2025-01-16,2025-02-04,"Pell, Corwin",2025,True,UC Davis
+EIC-100193,Ilunga Gil,"Kettering, Sofia",ACCT-1011,Electron microscopy grid prep,Electron microscopy,120.00,3,360.00,2022-10-17,2022-09-08,2022-09-10,2022-09-17,"Ridley, Juno",2023,True,UC Davis
+EIC-100194,Ilunga Gil,"Kettering, Sofia",ACCT-1011,Instrument training,Training,150.00,1,150.00,2025-01-19,2024-12-02,2024-12-04,2024-12-20,"Ridley, Juno",2025,False,UC Davis
+EIC-100195,Oyelaran Nils,"Lindqvist, Arjun",ACCT-1012,Light-sheet session (hour),Light microscopy,70.00,2,140.00,2024-02-17,2023-12-31,2023-12-31,2024-01-18,"Ridley, Juno",2024,True,UC Davis
+EIC-100196,Lachance Mina,"Lindqvist, Arjun",ACCT-1012,Confocal imaging (hour),Light microscopy,45.00,4,180.00,2026-07-29,2026-06-28,2026-06-29,2026-06-29,"Ridley, Juno",2026,True,UC Davis
+EIC-100197,Oyelaran Nils,"Lindqvist, Arjun",ACCT-1012,Instrument training,Training,150.00,3,450.00,2026-07-30,2026-06-20,2026-06-22,2026-06-30,"Ridley, Juno",2026,False,UC Davis
+EIC-100198,Abara Ilya,"Lindqvist, Arjun",ACCT-1012,Electron microscopy grid prep,Electron microscopy,120.00,3,360.00,2023-04-03,2023-02-11,2023-02-12,2023-03-04,"Ridley, Juno",2023,True,UC Davis
+EIC-100199,Lachance Mina,"Lindqvist, Arjun",ACCT-1012,Super-resolution session (hour),Super-resolution,95.00,3,285.00,2024-09-01,2024-07-13,2024-07-15,2024-08-02,"Pell, Corwin",2025,True,UC Davis
+EIC-100200,Oyelaran Nils,"Lindqvist, Arjun",ACCT-1012,Image analysis consult (hour),Analysis,60.00,4,240.00,2024-05-29,2024-04-27,2024-04-29,2024-04-29,"Pell, Corwin",2024,True,UC Davis
+EIC-100201,Oyelaran Nils,"Lindqvist, Arjun",ACCT-1012,Super-resolution session (hour),Super-resolution,95.00,3,285.00,2025-05-28,2025-04-15,2025-04-17,2025-04-28,"Ridley, Juno",2025,True,UC Davis
+EIC-100202,Lachance Mina,"Lindqvist, Arjun",ACCT-1012,Instrument training,Training,150.00,1,150.00,2026-01-06,2025-11-24,2025-11-25,2025-12-07,"Ridley, Juno",2026,True,UC Davis
+EIC-100203,Oyelaran Nils,"Lindqvist, Arjun",ACCT-1012,Super-resolution session (hour),Super-resolution,95.00,6,570.00,2022-11-01,2022-09-14,2022-09-14,2022-10-02,"Ridley, Juno",2023,True,UC Davis
+EIC-100204,Abara Ilya,"Lindqvist, Arjun",ACCT-1012,Electron microscopy grid prep,Electron microscopy,120.00,3,360.00,2025-01-07,2024-12-07,2024-12-08,2024-12-08,"Pell, Corwin",2025,True,UC Davis
+EIC-100205,Lachance Mina,"Lindqvist, Arjun",ACCT-1012,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2024-06-08,2024-04-27,2024-04-29,2024-05-09,"Pell, Corwin",2024,True,UC Davis
+EIC-100206,Oyelaran Nils,"Lindqvist, Arjun",ACCT-1012,Super-resolution session (hour),Super-resolution,95.00,2,190.00,2024-06-20,2024-05-10,2024-05-12,2024-05-21,"Ridley, Juno",2024,True,UC Davis
+EIC-100207,Lachance Mina,"Lindqvist, Arjun",ACCT-1012,Confocal imaging (hour),Light microscopy,45.00,4,180.00,2025-07-01,2025-05-13,2025-05-14,2025-06-01,"Pell, Corwin",2025,True,UC Davis
+EIC-100208,Lachance Mina,"Lindqvist, Arjun",ACCT-1012,Confocal imaging (hour),Light microscopy,45.00,2,90.00,2026-08-03,2026-06-16,2026-06-16,2026-07-04,"Ridley, Juno",2027,True,UC Davis
+EIC-100209,Abara Ilya,"Lindqvist, Arjun",ACCT-1012,Electron microscopy grid prep,Electron microscopy,120.00,4,480.00,2025-01-10,2024-11-23,2024-11-26,2024-12-11,"Ridley, Juno",2025,True,UC Davis
+EIC-100210,Oyelaran Nils,"Lindqvist, Arjun",ACCT-1012,Light-sheet session (hour),Light microscopy,70.00,4,280.00,2025-05-06,2025-03-31,2025-04-01,2025-04-06,"Ridley, Juno",2025,True,UC Davis
+EIC-100211,Esterhuizen Mina,"Merriweather, Chiara",ACCT-1013,Confocal imaging (hour),Light microscopy,45.00,3,135.00,2026-09-21,2026-08-20,2026-08-20,2026-08-22,"Ridley, Juno",2027,True,UC Davis
+EIC-100212,Esterhuizen Mina,"Merriweather, Chiara",ACCT-1013,Image analysis consult (hour),Analysis,60.00,6,360.00,2024-07-22,2024-06-10,2024-06-11,2024-06-22,"Ridley, Juno",2024,True,UC Davis
+EIC-100213,Esterhuizen Mina,"Merriweather, Chiara",ACCT-1013,Confocal imaging (hour),Light microscopy,45.00,4,180.00,2026-03-09,2026-01-18,2026-01-20,2026-02-07,"Pell, Corwin",2026,True,UC Davis
+EIC-100214,Esterhuizen Mina,"Merriweather, Chiara",ACCT-1013,Confocal imaging (hour),Light microscopy,45.00,4,180.00,2026-09-25,2026-08-14,2026-08-15,2026-08-26,"Pell, Corwin",2027,True,UC Davis
+EIC-100215,Esterhuizen Mina,"Merriweather, Chiara",ACCT-1013,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2026-05-23,2026-04-05,2026-04-05,2026-04-23,"Pell, Corwin",2026,True,UC Davis
+EIC-100216,Esterhuizen Mina,"Merriweather, Chiara",ACCT-1013,Instrument training,Training,150.00,6,900.00,2024-01-29,2023-12-28,2023-12-29,2023-12-30,"Ridley, Juno",2024,False,UC Davis
+EIC-100217,Esterhuizen Mina,"Merriweather, Chiara",ACCT-1013,Confocal imaging (hour),Light microscopy,45.00,2,90.00,2026-01-05,2025-11-27,2025-11-27,2025-12-06,"Ridley, Juno",2026,True,UC Davis
+EIC-100218,Esterhuizen Mina,"Merriweather, Chiara",ACCT-1013,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2024-03-31,2024-02-18,2024-02-19,2024-03-01,"Ridley, Juno",2024,True,UC Davis
+EIC-100219,Esterhuizen Mina,"Merriweather, Chiara",ACCT-1013,Confocal imaging (hour),Light microscopy,45.00,3,135.00,2022-09-29,2022-08-22,2022-08-22,2022-08-30,"Ridley, Juno",2023,True,UC Davis
+EIC-100220,Esterhuizen Mina,"Merriweather, Chiara",ACCT-1013,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2025-02-23,2025-01-06,2025-01-06,2025-01-24,"Pell, Corwin",2025,True,UC Davis
+EIC-100221,Esterhuizen Mina,"Merriweather, Chiara",ACCT-1013,Light-sheet session (hour),Light microscopy,70.00,4,280.00,2022-12-22,2022-11-12,2022-11-15,2022-11-22,"Pell, Corwin",2023,True,UC Davis
+EIC-100222,Esterhuizen Mina,"Merriweather, Chiara",ACCT-1013,Instrument training,Training,150.00,2,300.00,2025-02-05,2024-12-28,2024-12-30,2025-01-06,"Pell, Corwin",2025,False,UC Davis
+EIC-100223,Esterhuizen Mina,"Merriweather, Chiara",ACCT-1013,Instrument training,Training,150.00,3,450.00,2024-07-23,2024-06-12,2024-06-12,2024-06-23,"Ridley, Juno",2024,False,UC Davis
+EIC-100224,Esterhuizen Mina,"Merriweather, Chiara",ACCT-1013,Confocal imaging (hour),Light microscopy,45.00,6,270.00,2023-12-18,2023-10-30,2023-10-31,2023-11-18,"Pell, Corwin",2024,True,UC Davis
+EIC-100225,Esterhuizen Mina,"Merriweather, Chiara",ACCT-1013,Image analysis consult (hour),Analysis,60.00,3,180.00,2024-01-14,2023-12-04,2023-12-05,2023-12-15,"Ridley, Juno",2024,True,UC Davis
+EIC-100226,Esterhuizen Mina,"Merriweather, Chiara",ACCT-1013,Image analysis consult (hour),Analysis,60.00,2,120.00,2022-12-30,2022-11-18,2022-11-20,2022-11-30,"Ridley, Juno",2023,True,UC Davis
+EIC-100227,Esterhuizen Mina,"Merriweather, Chiara",ACCT-1013,Instrument training,Training,150.00,1,150.00,2025-09-29,2025-08-19,2025-08-21,2025-08-30,"Pell, Corwin",2026,True,UC Davis
+EIC-100228,Esterhuizen Mina,"Merriweather, Chiara",ACCT-1013,Super-resolution session (hour),Super-resolution,95.00,2,190.00,2024-03-08,2024-02-04,2024-02-07,2024-02-07,"Pell, Corwin",2024,True,UC Davis
+EIC-100229,Abara Ada,"Northcott, Emeka",ACCT-1014,Image analysis consult (hour),Analysis,60.00,6,360.00,2022-11-13,2022-10-06,2022-10-07,2022-10-14,"Pell, Corwin",2023,True,UC Davis
+EIC-100230,Delacroix Mina,"Northcott, Emeka",ACCT-1014,Electron microscopy grid prep,Electron microscopy,120.00,6,720.00,2025-07-15,2025-06-04,2025-06-04,2025-06-15,"Ridley, Juno",2025,True,UC Davis
+EIC-100231,Delacroix Mina,"Northcott, Emeka",ACCT-1014,Image analysis consult (hour),Analysis,60.00,4,240.00,2022-09-27,2022-08-18,2022-08-19,2022-08-28,"Ridley, Juno",2023,True,UC Davis
+EIC-100232,Abara Ada,"Northcott, Emeka",ACCT-1014,Electron microscopy grid prep,Electron microscopy,120.00,4,480.00,2023-11-08,2023-09-26,2023-09-27,2023-10-09,"Ridley, Juno",2024,True,UC Davis
+EIC-100233,Abara Ada,"Northcott, Emeka",ACCT-1014,Image analysis consult (hour),Analysis,60.00,2,120.00,2024-07-31,2024-06-11,2024-06-11,2024-07-01,"Ridley, Juno",2025,True,UC Davis
+EIC-100234,Ilunga Dita,"Northcott, Emeka",ACCT-1014,Super-resolution session (hour),Super-resolution,95.00,3,285.00,2023-05-18,2023-04-08,2023-04-11,2023-04-18,"Pell, Corwin",2023,True,UC Davis
+EIC-100235,Ilunga Dita,"Northcott, Emeka",ACCT-1014,Super-resolution session (hour),Super-resolution,95.00,2,190.00,2026-07-23,2026-06-19,2026-06-22,2026-06-23,"Pell, Corwin",2026,True,UC Davis
+EIC-100236,Ilunga Dita,"Northcott, Emeka",ACCT-1014,Image analysis consult (hour),Analysis,60.00,3,180.00,2024-12-27,2024-11-05,2024-11-07,2024-11-27,"Pell, Corwin",2025,True,UC Davis
+EIC-100237,Delacroix Mina,"Northcott, Emeka",ACCT-1014,Super-resolution session (hour),Super-resolution,95.00,4,380.00,2026-01-26,2025-12-20,2025-12-21,2025-12-27,"Ridley, Juno",2026,True,UC Davis
+EIC-100238,Delacroix Mina,"Northcott, Emeka",ACCT-1014,Instrument training,Training,150.00,4,600.00,2025-05-01,2025-03-21,2025-03-24,2025-04-01,"Ridley, Juno",2025,False,UC Davis
+EIC-100239,Delacroix Mina,"Northcott, Emeka",ACCT-1014,Instrument training,Training,150.00,6,900.00,2023-11-19,2023-10-14,2023-10-15,2023-10-20,"Pell, Corwin",2024,False,UC Davis
+EIC-100240,Delacroix Mina,"Northcott, Emeka",ACCT-1014,Confocal imaging (hour),Light microscopy,45.00,3,135.00,2026-04-07,2026-02-16,2026-02-18,2026-03-08,"Pell, Corwin",2026,True,UC Davis
+EIC-100241,Ilunga Dita,"Northcott, Emeka",ACCT-1014,Confocal imaging (hour),Light microscopy,45.00,2,90.00,2026-05-20,2026-04-15,2026-04-17,2026-04-20,"Pell, Corwin",2026,True,UC Davis
+EIC-100242,Ilunga Dita,"Northcott, Emeka",ACCT-1014,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2026-09-07,2026-07-25,2026-07-25,2026-08-08,"Pell, Corwin",2027,True,UC Davis
+EIC-100243,Abara Ada,"Northcott, Emeka",ACCT-1014,Instrument training,Training,150.00,3,450.00,2025-12-17,2025-11-14,2025-11-17,2025-11-17,"Ridley, Juno",2026,True,UC Davis
+EIC-100244,Delacroix Mina,"Northcott, Emeka",ACCT-1014,Image analysis consult (hour),Analysis,60.00,4,240.00,2026-01-07,2025-12-02,2025-12-04,2025-12-08,"Ridley, Juno",2026,True,UC Davis
+EIC-100245,Delacroix Mina,"Northcott, Emeka",ACCT-1014,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2022-09-21,2022-08-01,2022-08-02,2022-08-22,"Pell, Corwin",2023,True,UC Davis
+EIC-100246,Ilunga Dita,"Northcott, Emeka",ACCT-1014,Instrument training,Training,150.00,1,150.00,2023-04-09,2023-02-18,2023-02-21,2023-03-10,"Pell, Corwin",2023,False,UC Davis
+EIC-100247,Abara Ada,"Northcott, Emeka",ACCT-1014,Light-sheet session (hour),Light microscopy,70.00,4,280.00,2024-04-13,2024-02-23,2024-02-26,2024-03-14,"Pell, Corwin",2024,True,UC Davis
+EIC-100248,Ilunga Dita,"Northcott, Emeka",ACCT-1014,Instrument training,Training,150.00,1,150.00,2023-03-20,2023-02-07,2023-02-08,2023-02-18,"Pell, Corwin",2023,False,UC Davis
+EIC-100249,Delacroix Mina,"Northcott, Emeka",ACCT-1014,Instrument training,Training,150.00,1,150.00,2025-04-01,2025-02-15,2025-02-16,2025-03-02,"Pell, Corwin",2025,True,UC Davis
+EIC-100250,Ilunga Dita,"Northcott, Emeka",ACCT-1014,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2026-01-10,2025-11-20,2025-11-22,2025-12-11,"Pell, Corwin",2026,True,UC Davis
+EIC-100251,Ilunga Dita,"Northcott, Emeka",ACCT-1014,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2022-09-08,2022-08-01,2022-08-02,2022-08-09,"Ridley, Juno",2023,True,UC Davis
+EIC-100252,Delacroix Mina,"Northcott, Emeka",ACCT-1014,Instrument training,Training,150.00,6,900.00,2022-10-18,2022-09-06,2022-09-06,2022-09-18,"Pell, Corwin",2023,True,UC Davis
+EIC-100253,Nakashima Hana,"Ostrander, Yuki",ACCT-1015,Light-sheet session (hour),Light microscopy,70.00,4,280.00,2024-04-13,2024-03-10,2024-03-10,2024-03-14,"Ridley, Juno",2024,True,UC Davis
+EIC-100254,Nakashima Hana,"Ostrander, Yuki",ACCT-1015,Confocal imaging (hour),Light microscopy,45.00,3,135.00,2025-07-23,2025-06-09,2025-06-10,2025-06-23,"Pell, Corwin",2025,True,UC Davis
+EIC-100255,Nakashima Hana,"Ostrander, Yuki",ACCT-1015,Confocal imaging (hour),Light microscopy,45.00,6,270.00,2026-03-19,2026-02-01,2026-02-01,2026-02-17,"Ridley, Juno",2026,True,UC Davis
+EIC-100256,Nakashima Hana,"Ostrander, Yuki",ACCT-1015,Super-resolution session (hour),Super-resolution,95.00,3,285.00,2025-09-02,2025-07-16,2025-07-16,2025-08-03,"Pell, Corwin",2026,True,UC Davis
+EIC-100257,Nakashima Hana,"Ostrander, Yuki",ACCT-1015,Image analysis consult (hour),Analysis,60.00,2,120.00,2022-11-08,2022-09-24,2022-09-27,2022-10-09,"Ridley, Juno",2023,True,UC Davis
+EIC-100258,Nakashima Hana,"Ostrander, Yuki",ACCT-1015,Confocal imaging (hour),Light microscopy,45.00,6,270.00,2025-06-28,2025-05-17,2025-05-20,2025-05-29,"Pell, Corwin",2025,True,UC Davis
+EIC-100259,Nakashima Hana,"Ostrander, Yuki",ACCT-1015,Super-resolution session (hour),Super-resolution,95.00,4,380.00,2024-04-13,2024-02-24,2024-02-27,2024-03-14,"Ridley, Juno",2024,True,UC Davis
+EIC-100260,Nakashima Hana,"Ostrander, Yuki",ACCT-1015,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2022-09-30,2022-08-10,2022-08-13,2022-08-31,"Pell, Corwin",2023,True,UC Davis
+EIC-100261,Nakashima Hana,"Ostrander, Yuki",ACCT-1015,Super-resolution session (hour),Super-resolution,95.00,6,570.00,2023-09-23,2023-08-20,2023-08-20,2023-08-24,"Pell, Corwin",2024,True,UC Davis
+EIC-100262,Jablonski Fen,"Pemberton, Lucia",ACCT-1016,Electron microscopy grid prep,Electron microscopy,120.00,3,360.00,2025-03-10,2025-02-06,2025-02-06,2025-02-08,"Pell, Corwin",2025,True,UC Davis
+EIC-100263,Abara Fen,"Pemberton, Lucia",ACCT-1016,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2025-07-12,2025-05-30,2025-05-30,2025-06-12,"Pell, Corwin",2025,True,UC Davis
+EIC-100264,Abara Fen,"Pemberton, Lucia",ACCT-1016,Super-resolution session (hour),Super-resolution,95.00,3,285.00,2025-07-26,2025-06-10,2025-06-11,2025-06-26,"Pell, Corwin",2025,True,UC Davis
+EIC-100265,Abara Fen,"Pemberton, Lucia",ACCT-1016,Electron microscopy grid prep,Electron microscopy,120.00,6,720.00,2026-04-01,2026-02-24,2026-02-27,2026-03-02,"Ridley, Juno",2026,True,UC Davis
+EIC-100266,Abara Fen,"Pemberton, Lucia",ACCT-1016,Super-resolution session (hour),Super-resolution,95.00,4,380.00,2023-07-31,2023-06-18,2023-06-21,2023-07-01,"Ridley, Juno",2024,True,UC Davis
+EIC-100267,Abara Fen,"Pemberton, Lucia",ACCT-1016,Light-sheet session (hour),Light microscopy,70.00,3,210.00,2025-11-09,2025-09-18,2025-09-20,2025-10-10,"Pell, Corwin",2026,True,UC Davis
+EIC-100268,Abara Fen,"Pemberton, Lucia",ACCT-1016,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2026-06-01,2026-04-20,2026-04-21,2026-05-02,"Pell, Corwin",2026,True,UC Davis
+EIC-100269,Abara Fen,"Pemberton, Lucia",ACCT-1016,Super-resolution session (hour),Super-resolution,95.00,6,570.00,2024-02-25,2024-01-20,2024-01-21,2024-01-26,"Ridley, Juno",2024,True,UC Davis
+EIC-100270,Abara Fen,"Pemberton, Lucia",ACCT-1016,Confocal imaging (hour),Light microscopy,45.00,3,135.00,2023-07-08,2023-06-02,2023-06-02,2023-06-08,"Ridley, Juno",2023,True,UC Davis
+EIC-100271,Jablonski Fen,"Pemberton, Lucia",ACCT-1016,Confocal imaging (hour),Light microscopy,45.00,2,90.00,2026-11-12,2026-09-23,2026-09-26,2026-10-13,"Pell, Corwin",2027,True,UC Davis
+EIC-100272,Abara Fen,"Pemberton, Lucia",ACCT-1016,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2025-11-22,2025-10-08,2025-10-08,2025-10-23,"Pell, Corwin",2026,True,UC Davis
+EIC-100273,Abara Fen,"Pemberton, Lucia",ACCT-1016,Super-resolution session (hour),Super-resolution,95.00,6,570.00,2024-08-21,2024-07-16,2024-07-17,2024-07-22,"Ridley, Juno",2025,True,UC Davis
+EIC-100274,Abara Fen,"Pemberton, Lucia",ACCT-1016,Instrument training,Training,150.00,2,300.00,2023-02-16,2022-12-29,2022-12-31,2023-01-17,"Ridley, Juno",2023,False,UC Davis
+EIC-100275,Jablonski Fen,"Pemberton, Lucia",ACCT-1016,Light-sheet session (hour),Light microscopy,70.00,4,280.00,2024-03-01,2024-01-24,2024-01-26,2024-01-31,"Pell, Corwin",2024,True,UC Davis
+EIC-100276,Jablonski Fen,"Pemberton, Lucia",ACCT-1016,Image analysis consult (hour),Analysis,60.00,2,120.00,2023-07-28,2023-06-08,2023-06-11,2023-06-28,"Ridley, Juno",2023,True,UC Davis
+EIC-100277,Jablonski Fen,"Pemberton, Lucia",ACCT-1016,Super-resolution session (hour),Super-resolution,95.00,2,190.00,2025-10-15,2025-09-02,2025-09-03,2025-09-15,"Ridley, Juno",2026,True,UC Davis
+EIC-100278,Abara Fen,"Pemberton, Lucia",ACCT-1016,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2026-07-11,2026-05-20,2026-05-22,2026-06-11,"Ridley, Juno",2026,True,UC Davis
+EIC-100279,Abara Fen,"Pemberton, Lucia",ACCT-1016,Confocal imaging (hour),Light microscopy,45.00,6,270.00,2026-10-14,2026-09-03,2026-09-06,2026-09-14,"Ridley, Juno",2027,True,UC Davis
+EIC-100280,Abara Fen,"Pemberton, Lucia",ACCT-1016,Instrument training,Training,150.00,3,450.00,2022-09-08,2022-07-29,2022-07-30,2022-08-09,"Ridley, Juno",2023,False,UC Davis
+EIC-100281,Jablonski Fen,"Pemberton, Lucia",ACCT-1016,Image analysis consult (hour),Analysis,60.00,1,60.00,2024-10-28,2024-09-17,2024-09-17,2024-09-28,"Pell, Corwin",2025,True,UC Davis
+EIC-100282,Jablonski Fen,"Pemberton, Lucia",ACCT-1016,Image analysis consult (hour),Analysis,60.00,1,60.00,2023-09-12,2023-08-09,2023-08-12,2023-08-13,"Ridley, Juno",2024,True,UC Davis
+EIC-100283,Jablonski Fen,"Pemberton, Lucia",ACCT-1016,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2025-11-10,2025-09-23,2025-09-25,2025-10-11,"Ridley, Juno",2026,True,UC Davis
+EIC-100284,Jablonski Fen,"Pemberton, Lucia",ACCT-1016,Instrument training,Training,150.00,2,300.00,2024-05-21,2024-04-12,2024-04-14,2024-04-21,"Pell, Corwin",2024,False,UC Davis
+EIC-100285,Abara Fen,"Pemberton, Lucia",ACCT-1016,Confocal imaging (hour),Light microscopy,45.00,4,180.00,2023-01-11,2022-12-08,2022-12-08,2022-12-12,"Ridley, Juno",2023,True,UC Davis
+EIC-100286,Jablonski Fen,"Pemberton, Lucia",ACCT-1016,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2026-01-07,2025-11-25,2025-11-26,2025-12-08,"Pell, Corwin",2026,True,UC Davis
+EIC-100287,Nakashima Dita,"Quenneville, Dario",ACCT-1017,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2026-06-13,2026-05-05,2026-05-08,2026-05-14,"Pell, Corwin",2026,True,UC Davis
+EIC-100288,Cisneros-Lau Fen,"Quenneville, Dario",ACCT-1017,Instrument training,Training,150.00,1,150.00,2023-11-05,2023-09-29,2023-09-30,2023-10-06,"Pell, Corwin",2024,False,UC Davis
+EIC-100289,Cisneros-Lau Fen,"Quenneville, Dario",ACCT-1017,Instrument training,Training,150.00,2,300.00,2024-05-25,2024-04-12,2024-04-12,2024-04-25,"Pell, Corwin",2024,True,UC Davis
+EIC-100290,Nakashima Dita,"Quenneville, Dario",ACCT-1017,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2025-04-19,2025-03-13,2025-03-16,2025-03-20,"Pell, Corwin",2025,True,UC Davis
+EIC-100291,Nakashima Dita,"Quenneville, Dario",ACCT-1017,Light-sheet session (hour),Light microscopy,70.00,4,280.00,2024-11-04,2024-09-20,2024-09-22,2024-10-05,"Ridley, Juno",2025,True,UC Davis
+EIC-100292,Cisneros-Lau Fen,"Quenneville, Dario",ACCT-1017,Instrument training,Training,150.00,2,300.00,2022-12-20,2022-10-31,2022-10-31,2022-11-20,"Ridley, Juno",2023,False,UC Davis
+EIC-100293,Nakashima Dita,"Quenneville, Dario",ACCT-1017,Image analysis consult (hour),Analysis,60.00,1,60.00,2025-09-08,2025-07-30,2025-08-02,2025-08-09,"Pell, Corwin",2026,True,UC Davis
+EIC-100294,Nakashima Dita,"Quenneville, Dario",ACCT-1017,Super-resolution session (hour),Super-resolution,95.00,4,380.00,2023-02-22,2023-01-12,2023-01-15,2023-01-23,"Pell, Corwin",2023,True,UC Davis
+EIC-100295,Nakashima Dita,"Quenneville, Dario",ACCT-1017,Super-resolution session (hour),Super-resolution,95.00,3,285.00,2025-07-14,2025-06-01,2025-06-03,2025-06-14,"Pell, Corwin",2025,True,UC Davis
+EIC-100296,Nakashima Dita,"Quenneville, Dario",ACCT-1017,Super-resolution session (hour),Super-resolution,95.00,4,380.00,2023-03-03,2023-01-17,2023-01-19,2023-02-01,"Pell, Corwin",2023,True,UC Davis
+EIC-100297,Nakashima Dita,"Quenneville, Dario",ACCT-1017,Super-resolution session (hour),Super-resolution,95.00,6,570.00,2025-01-05,2024-11-19,2024-11-21,2024-12-06,"Pell, Corwin",2025,True,UC Davis
+EIC-100298,Nakashima Dita,"Quenneville, Dario",ACCT-1017,Image analysis consult (hour),Analysis,60.00,4,240.00,2026-06-17,2026-05-16,2026-05-17,2026-05-18,"Pell, Corwin",2026,True,UC Davis
+EIC-100299,Cisneros-Lau Fen,"Quenneville, Dario",ACCT-1017,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2026-11-07,2026-09-26,2026-09-29,2026-10-08,"Pell, Corwin",2027,True,UC Davis
+EIC-100300,Nakashima Dita,"Quenneville, Dario",ACCT-1017,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2023-03-10,2023-01-23,2023-01-24,2023-02-08,"Pell, Corwin",2023,True,UC Davis
+EIC-100301,Nakashima Dita,"Quenneville, Dario",ACCT-1017,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2024-05-12,2024-03-27,2024-03-28,2024-04-12,"Pell, Corwin",2024,True,UC Davis
+EIC-100302,Cisneros-Lau Fen,"Quenneville, Dario",ACCT-1017,Confocal imaging (hour),Light microscopy,45.00,2,90.00,2024-11-01,2024-09-28,2024-09-28,2024-10-02,"Pell, Corwin",2025,True,UC Davis
+EIC-100303,Nakashima Dita,"Quenneville, Dario",ACCT-1017,Electron microscopy grid prep,Electron microscopy,120.00,6,720.00,2026-10-17,2026-09-02,2026-09-02,2026-09-17,"Pell, Corwin",2027,True,UC Davis
+EIC-100304,Nakashima Dita,"Quenneville, Dario",ACCT-1017,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2025-12-13,2025-10-24,2025-10-27,2025-11-13,"Pell, Corwin",2026,True,UC Davis
+EIC-100305,Nakashima Dita,"Quenneville, Dario",ACCT-1017,Light-sheet session (hour),Light microscopy,70.00,4,280.00,2026-01-05,2025-11-27,2025-11-27,2025-12-06,"Ridley, Juno",2026,True,UC Davis
+EIC-100306,Nakashima Dita,"Quenneville, Dario",ACCT-1017,Confocal imaging (hour),Light microscopy,45.00,6,270.00,2024-06-30,2024-05-12,2024-05-12,2024-05-31,"Pell, Corwin",2024,True,UC Davis
+EIC-100307,Nakashima Dita,"Quenneville, Dario",ACCT-1017,Light-sheet session (hour),Light microscopy,70.00,4,280.00,2023-09-20,2023-08-17,2023-08-19,2023-08-21,"Ridley, Juno",2024,True,UC Davis
+EIC-100308,Cisneros-Lau Fen,"Quenneville, Dario",ACCT-1017,Image analysis consult (hour),Analysis,60.00,2,120.00,2026-01-06,2025-11-21,2025-11-22,2025-12-07,"Pell, Corwin",2026,True,UC Davis
+EIC-100309,Cisneros-Lau Fen,"Quenneville, Dario",ACCT-1017,Super-resolution session (hour),Super-resolution,95.00,6,570.00,2023-07-20,2023-06-07,2023-06-08,2023-06-20,"Pell, Corwin",2023,True,UC Davis
+EIC-100310,Cisneros-Lau Fen,"Quenneville, Dario",ACCT-1017,Electron microscopy grid prep,Electron microscopy,120.00,4,480.00,2024-01-28,2023-12-17,2023-12-19,2023-12-29,"Ridley, Juno",2024,True,UC Davis
+EIC-100311,Nakashima Dita,"Quenneville, Dario",ACCT-1017,Image analysis consult (hour),Analysis,60.00,6,360.00,2026-04-05,2026-02-12,2026-02-14,2026-03-06,"Ridley, Juno",2026,True,UC Davis
+EIC-100312,Cisneros-Lau Fen,"Quenneville, Dario",ACCT-1017,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2026-01-20,2025-12-07,2025-12-07,2025-12-21,"Ridley, Juno",2026,True,UC Davis
+EIC-100313,Cisneros-Lau Fen,"Quenneville, Dario",ACCT-1017,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2024-10-19,2024-09-06,2024-09-06,2024-09-19,"Ridley, Juno",2025,True,UC Davis
+EIC-100314,Cisneros-Lau Fen,"Quenneville, Dario",ACCT-1017,Super-resolution session (hour),Super-resolution,95.00,2,190.00,2026-08-06,2026-06-21,2026-06-24,2026-07-07,"Pell, Corwin",2027,True,UC Davis
+EIC-100315,Nakashima Dita,"Quenneville, Dario",ACCT-1017,Image analysis consult (hour),Analysis,60.00,1,60.00,2025-10-29,2025-09-14,2025-09-16,2025-09-29,"Ridley, Juno",2026,True,UC Davis
+EIC-100316,Nakashima Dita,"Quenneville, Dario",ACCT-1017,Electron microscopy grid prep,Electron microscopy,120.00,3,360.00,2026-10-10,2026-08-22,2026-08-22,2026-09-10,"Pell, Corwin",2027,True,UC Davis
+EIC-100317,Nakashima Dita,"Quenneville, Dario",ACCT-1017,Image analysis consult (hour),Analysis,60.00,6,360.00,2026-03-20,2026-02-09,2026-02-12,2026-02-18,"Pell, Corwin",2026,True,UC Davis
+EIC-100318,Cisneros-Lau Fen,"Quenneville, Dario",ACCT-1017,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2024-01-05,2023-11-17,2023-11-19,2023-12-06,"Pell, Corwin",2024,True,UC Davis
+EIC-100319,Gulbransen Kai,"Rasmussen-Hale, Ines",ACCT-1018,Instrument training,Training,150.00,3,450.00,2023-08-22,2023-07-20,2023-07-23,2023-07-23,"Pell, Corwin",2024,False,UC Davis
+EIC-100320,Gulbransen Kai,"Rasmussen-Hale, Ines",ACCT-1018,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2023-07-24,2023-06-12,2023-06-12,2023-06-24,"Ridley, Juno",2023,True,UC Davis
+EIC-100321,Haddix Pax,"Rasmussen-Hale, Ines",ACCT-1018,Image analysis consult (hour),Analysis,60.00,6,360.00,2023-05-31,2023-04-16,2023-04-17,2023-05-01,"Pell, Corwin",2023,True,UC Davis
+EIC-100322,Haddix Pax,"Rasmussen-Hale, Ines",ACCT-1018,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2024-01-05,2023-11-17,2023-11-18,2023-12-06,"Pell, Corwin",2024,True,UC Davis
+EIC-100323,Haddix Pax,"Rasmussen-Hale, Ines",ACCT-1018,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2024-01-13,2023-11-27,2023-11-30,2023-12-14,"Ridley, Juno",2024,True,UC Davis
+EIC-100324,Gulbransen Kai,"Rasmussen-Hale, Ines",ACCT-1018,Super-resolution session (hour),Super-resolution,95.00,4,380.00,2026-09-11,2026-08-08,2026-08-09,2026-08-12,"Pell, Corwin",2027,True,UC Davis
+EIC-100325,Abara Nils,"Rasmussen-Hale, Ines",ACCT-1018,Electron microscopy grid prep,Electron microscopy,120.00,4,480.00,2024-02-17,2024-01-04,2024-01-06,2024-01-18,"Ridley, Juno",2024,True,UC Davis
+EIC-100326,Haddix Pax,"Rasmussen-Hale, Ines",ACCT-1018,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2026-07-03,2026-05-26,2026-05-28,2026-06-03,"Pell, Corwin",2026,True,UC Davis
+EIC-100327,Haddix Pax,"Rasmussen-Hale, Ines",ACCT-1018,Light-sheet session (hour),Light microscopy,70.00,4,280.00,2022-08-19,2022-07-14,2022-07-15,2022-07-20,"Pell, Corwin",2023,True,UC Davis
+EIC-100328,Gulbransen Kai,"Rasmussen-Hale, Ines",ACCT-1018,Light-sheet session (hour),Light microscopy,70.00,6,420.00,2025-08-14,2025-06-27,2025-06-27,2025-07-15,"Ridley, Juno",2026,True,UC Davis
+EIC-100329,Gulbransen Kai,"Rasmussen-Hale, Ines",ACCT-1018,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2024-08-17,2024-07-13,2024-07-14,2024-07-18,"Ridley, Juno",2025,True,UC Davis
+EIC-100330,Abara Nils,"Rasmussen-Hale, Ines",ACCT-1018,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2024-05-08,2024-03-24,2024-03-24,2024-04-08,"Ridley, Juno",2024,True,UC Davis
+EIC-100331,Gulbransen Kai,"Rasmussen-Hale, Ines",ACCT-1018,Light-sheet session (hour),Light microscopy,70.00,3,210.00,2023-05-07,2023-03-21,2023-03-24,2023-04-07,"Pell, Corwin",2023,True,UC Davis
+EIC-100332,Abara Nils,"Rasmussen-Hale, Ines",ACCT-1018,Light-sheet session (hour),Light microscopy,70.00,4,280.00,2023-09-03,2023-07-23,2023-07-26,2023-08-04,"Pell, Corwin",2024,True,UC Davis
+EIC-100333,Haddix Pax,"Rasmussen-Hale, Ines",ACCT-1018,Super-resolution session (hour),Super-resolution,95.00,2,190.00,2026-03-09,2026-01-17,2026-01-18,2026-02-07,"Pell, Corwin",2026,True,UC Davis
+EIC-100334,Haddix Pax,"Rasmussen-Hale, Ines",ACCT-1018,Super-resolution session (hour),Super-resolution,95.00,2,190.00,2026-08-23,2026-07-12,2026-07-14,2026-07-24,"Pell, Corwin",2027,True,UC Davis
+EIC-100335,Abara Nils,"Rasmussen-Hale, Ines",ACCT-1018,Super-resolution session (hour),Super-resolution,95.00,4,380.00,2026-03-01,2026-01-20,2026-01-21,2026-01-30,"Pell, Corwin",2026,True,UC Davis
+EIC-100336,Haddix Pax,"Rasmussen-Hale, Ines",ACCT-1018,Light-sheet session (hour),Light microscopy,70.00,2,140.00,2026-03-05,2026-01-24,2026-01-24,2026-02-03,"Ridley, Juno",2026,True,UC Davis
+EIC-100337,Gulbransen Kai,"Rasmussen-Hale, Ines",ACCT-1018,Instrument training,Training,150.00,3,450.00,2023-08-25,2023-07-16,2023-07-16,2023-07-26,"Pell, Corwin",2024,False,UC Davis
+EIC-100338,Haddix Pax,"Rasmussen-Hale, Ines",ACCT-1018,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2025-04-09,2025-02-22,2025-02-23,2025-03-10,"Pell, Corwin",2025,True,UC Davis
+EIC-100339,Gulbransen Kai,"Rasmussen-Hale, Ines",ACCT-1018,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2026-01-12,2025-11-30,2025-12-02,2025-12-13,"Pell, Corwin",2026,True,UC Davis
+EIC-100340,Haddix Pax,"Rasmussen-Hale, Ines",ACCT-1018,Image analysis consult (hour),Analysis,60.00,2,120.00,2022-10-05,2022-08-30,2022-08-31,2022-09-05,"Ridley, Juno",2023,True,UC Davis
+EIC-100341,Abara Nils,"Rasmussen-Hale, Ines",ACCT-1018,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2026-05-19,2026-04-13,2026-04-13,2026-04-19,"Ridley, Juno",2026,True,UC Davis
+EIC-100342,Haddix Pax,"Rasmussen-Hale, Ines",ACCT-1018,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2024-04-09,2024-03-06,2024-03-08,2024-03-10,"Ridley, Juno",2024,True,UC Davis
+EIC-100343,Haddix Pax,"Rasmussen-Hale, Ines",ACCT-1018,Image analysis consult (hour),Analysis,60.00,3,180.00,2023-06-09,2023-04-20,2023-04-23,2023-05-10,"Pell, Corwin",2023,True,UC Davis
+EIC-100344,Gulbransen Kai,"Rasmussen-Hale, Ines",ACCT-1018,Image analysis consult (hour),Analysis,60.00,1,60.00,2022-12-12,2022-11-01,2022-11-04,2022-11-12,"Ridley, Juno",2023,True,UC Davis
+EIC-100345,Abara Nils,"Rasmussen-Hale, Ines",ACCT-1018,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2026-07-18,2026-06-14,2026-06-16,2026-06-18,"Ridley, Juno",2026,True,UC Davis
+EIC-100346,Gulbransen Kai,"Rasmussen-Hale, Ines",ACCT-1018,Electron microscopy grid prep,Electron microscopy,120.00,3,360.00,2026-06-25,2026-05-18,2026-05-19,2026-05-26,"Ridley, Juno",2026,True,UC Davis
+EIC-100347,Haddix Pax,"Rasmussen-Hale, Ines",ACCT-1018,Confocal imaging (hour),Light microscopy,45.00,3,135.00,2023-05-12,2023-04-03,2023-04-03,2023-04-12,"Ridley, Juno",2023,True,UC Davis
+EIC-100348,Gulbransen Hana,"Stavros, Bettina",ACCT-1019,Instrument training,Training,150.00,6,900.00,2023-10-13,2023-08-29,2023-08-30,2023-09-13,"Ridley, Juno",2024,False,UC Davis
+EIC-100349,Gulbransen Hana,"Stavros, Bettina",ACCT-1019,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2023-12-24,2023-11-15,2023-11-16,2023-11-24,"Ridley, Juno",2024,True,UC Davis
+EIC-100350,Pradhan Dita,"Stavros, Bettina",ACCT-1019,Instrument training,Training,150.00,2,300.00,2023-08-10,2023-07-07,2023-07-09,2023-07-11,"Ridley, Juno",2024,False,UC Davis
+EIC-100351,Brandvold Ilya,"Stavros, Bettina",ACCT-1019,Image analysis consult (hour),Analysis,60.00,2,120.00,2023-10-16,2023-08-30,2023-08-30,2023-09-16,"Pell, Corwin",2024,True,UC Davis
+EIC-100352,Pradhan Dita,"Stavros, Bettina",ACCT-1019,Image analysis consult (hour),Analysis,60.00,2,120.00,2025-02-02,2024-12-30,2024-12-31,2025-01-03,"Ridley, Juno",2025,True,UC Davis
+EIC-100353,Gulbransen Hana,"Stavros, Bettina",ACCT-1019,Image analysis consult (hour),Analysis,60.00,1,60.00,2025-05-25,2025-04-13,2025-04-13,2025-04-25,"Pell, Corwin",2025,True,UC Davis
+EIC-100354,Gulbransen Hana,"Stavros, Bettina",ACCT-1019,Light-sheet session (hour),Light microscopy,70.00,3,210.00,2023-12-08,2023-10-29,2023-11-01,2023-11-08,"Pell, Corwin",2024,True,UC Davis
+EIC-100355,Gulbransen Hana,"Stavros, Bettina",ACCT-1019,Electron microscopy grid prep,Electron microscopy,120.00,4,480.00,2025-07-11,2025-05-29,2025-06-01,2025-06-11,"Pell, Corwin",2025,True,UC Davis
+EIC-100356,Brandvold Ilya,"Stavros, Bettina",ACCT-1019,Confocal imaging (hour),Light microscopy,45.00,4,180.00,2023-05-07,2023-03-20,2023-03-21,2023-04-07,"Ridley, Juno",2023,True,UC Davis
+EIC-100357,Gulbransen Hana,"Stavros, Bettina",ACCT-1019,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2026-04-09,2026-03-02,2026-03-02,2026-03-10,"Ridley, Juno",2026,True,UC Davis
+EIC-100358,Gulbransen Hana,"Stavros, Bettina",ACCT-1019,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2026-07-11,2026-05-23,2026-05-26,2026-06-11,"Ridley, Juno",2026,True,UC Davis
+EIC-100359,Gulbransen Hana,"Stavros, Bettina",ACCT-1019,Image analysis consult (hour),Analysis,60.00,6,360.00,2024-11-07,2024-10-04,2024-10-07,2024-10-08,"Pell, Corwin",2025,True,UC Davis
+EIC-100360,Pradhan Dita,"Stavros, Bettina",ACCT-1019,Instrument training,Training,150.00,2,300.00,2026-04-16,2026-03-04,2026-03-06,2026-03-17,"Pell, Corwin",2026,True,UC Davis
+EIC-100361,Gulbransen Hana,"Stavros, Bettina",ACCT-1019,Instrument training,Training,150.00,1,150.00,2024-12-13,2024-11-05,2024-11-05,2024-11-13,"Ridley, Juno",2025,False,UC Davis
+EIC-100362,Brandvold Ilya,"Stavros, Bettina",ACCT-1019,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2022-10-04,2022-09-01,2022-09-03,2022-09-04,"Ridley, Juno",2023,True,UC Davis
+EIC-100363,Gulbransen Hana,"Stavros, Bettina",ACCT-1019,Instrument training,Training,150.00,1,150.00,2024-11-27,2024-10-09,2024-10-09,2024-10-28,"Ridley, Juno",2025,False,UC Davis
+EIC-100364,Pradhan Dita,"Stavros, Bettina",ACCT-1019,Confocal imaging (hour),Light microscopy,45.00,6,270.00,2026-01-13,2025-12-10,2025-12-12,2025-12-14,"Ridley, Juno",2026,True,UC Davis
+EIC-100365,Brandvold Ilya,"Stavros, Bettina",ACCT-1019,Instrument training,Training,150.00,1,150.00,2025-05-10,2025-04-03,2025-04-05,2025-04-10,"Ridley, Juno",2025,False,UC Davis
+EIC-100366,Gulbransen Hana,"Stavros, Bettina",ACCT-1019,Super-resolution session (hour),Super-resolution,95.00,6,570.00,2023-07-17,2023-05-31,2023-06-03,2023-06-17,"Ridley, Juno",2023,True,UC Davis
+EIC-100367,Gulbransen Hana,"Stavros, Bettina",ACCT-1019,Image analysis consult (hour),Analysis,60.00,6,360.00,2023-08-29,2023-07-28,2023-07-28,2023-07-30,"Ridley, Juno",2024,True,UC Davis
+EIC-100368,Pradhan Dita,"Stavros, Bettina",ACCT-1019,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2025-03-08,2025-02-04,2025-02-04,2025-02-06,"Ridley, Juno",2025,True,UC Davis
+EIC-100369,Brandvold Ilya,"Stavros, Bettina",ACCT-1019,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2025-11-21,2025-10-11,2025-10-13,2025-10-22,"Pell, Corwin",2026,True,UC Davis
+EIC-100370,Brandvold Ilya,"Stavros, Bettina",ACCT-1019,Light-sheet session (hour),Light microscopy,70.00,3,210.00,2026-01-24,2025-12-09,2025-12-11,2025-12-25,"Ridley, Juno",2026,True,UC Davis
+EIC-100371,Gulbransen Hana,"Stavros, Bettina",ACCT-1019,Confocal imaging (hour),Light microscopy,45.00,4,180.00,2025-10-02,2025-08-20,2025-08-23,2025-09-02,"Ridley, Juno",2026,True,UC Davis
+EIC-100372,Brandvold Ilya,"Stavros, Bettina",ACCT-1019,Super-resolution session (hour),Super-resolution,95.00,3,285.00,2024-04-04,2024-02-19,2024-02-19,2024-03-05,"Pell, Corwin",2024,True,UC Davis
+EIC-100373,Pradhan Dita,"Stavros, Bettina",ACCT-1019,Instrument training,Training,150.00,4,600.00,2022-08-12,2022-07-12,2022-07-12,2022-07-13,"Pell, Corwin",2023,False,UC Davis
+EIC-100374,Pradhan Dita,"Stavros, Bettina",ACCT-1019,Image analysis consult (hour),Analysis,60.00,1,60.00,2024-11-22,2024-10-08,2024-10-08,2024-10-23,"Pell, Corwin",2025,True,UC Davis
+EIC-100375,Gulbransen Hana,"Stavros, Bettina",ACCT-1019,Instrument training,Training,150.00,4,600.00,2024-11-28,2024-10-15,2024-10-15,2024-10-29,"Ridley, Juno",2025,True,UC Davis
+EIC-100376,Brandvold Ilya,"Stavros, Bettina",ACCT-1019,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2024-06-27,2024-05-19,2024-05-22,2024-05-28,"Ridley, Juno",2024,True,UC Davis
+EIC-100377,Brandvold Ilya,"Stavros, Bettina",ACCT-1019,Image analysis consult (hour),Analysis,60.00,1,60.00,2026-07-26,2026-06-21,2026-06-21,2026-06-26,"Pell, Corwin",2026,True,UC Davis
+EIC-100378,Gulbransen Hana,"Stavros, Bettina",ACCT-1019,Instrument training,Training,150.00,4,600.00,2024-04-23,2024-03-22,2024-03-24,2024-03-24,"Pell, Corwin",2024,True,UC Davis
+EIC-100379,Gulbransen Hana,"Stavros, Bettina",ACCT-1019,Electron microscopy grid prep,Electron microscopy,120.00,3,360.00,2024-09-14,2024-08-02,2024-08-04,2024-08-15,"Pell, Corwin",2025,True,UC Davis
+EIC-100380,Oyelaran Nils,"Thistlewood, Kenji",ACCT-1020,Light-sheet session (hour),Light microscopy,70.00,6,420.00,2026-07-20,2026-06-01,2026-06-03,2026-06-20,"Ridley, Juno",2026,True,UC Davis
+EIC-100381,Jablonski Nils,"Thistlewood, Kenji",ACCT-1020,Electron microscopy grid prep,Electron microscopy,120.00,3,360.00,2025-08-02,2025-06-27,2025-06-28,2025-07-03,"Ridley, Juno",2026,True,UC Davis
+EIC-100382,Lachance Ezra,"Thistlewood, Kenji",ACCT-1020,Electron microscopy grid prep,Electron microscopy,120.00,6,720.00,2025-01-18,2024-12-01,2024-12-03,2024-12-19,"Pell, Corwin",2025,True,UC Davis
+EIC-100383,Lachance Ezra,"Thistlewood, Kenji",ACCT-1020,Confocal imaging (hour),Light microscopy,45.00,3,135.00,2024-12-29,2024-11-13,2024-11-13,2024-11-29,"Pell, Corwin",2025,True,UC Davis
+EIC-100384,Jablonski Nils,"Thistlewood, Kenji",ACCT-1020,Instrument training,Training,150.00,4,600.00,2026-06-10,2026-04-20,2026-04-21,2026-05-11,"Ridley, Juno",2026,False,UC Davis
+EIC-100385,Oyelaran Nils,"Thistlewood, Kenji",ACCT-1020,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2023-11-16,2023-09-27,2023-09-30,2023-10-17,"Pell, Corwin",2024,True,UC Davis
+EIC-100386,Jablonski Nils,"Thistlewood, Kenji",ACCT-1020,Confocal imaging (hour),Light microscopy,45.00,3,135.00,2024-07-21,2024-06-14,2024-06-15,2024-06-21,"Ridley, Juno",2024,True,UC Davis
+EIC-100387,Oyelaran Nils,"Thistlewood, Kenji",ACCT-1020,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2023-02-04,2022-12-16,2022-12-18,2023-01-05,"Ridley, Juno",2023,True,UC Davis
+EIC-100388,Jablonski Nils,"Thistlewood, Kenji",ACCT-1020,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2024-12-07,2024-11-01,2024-11-02,2024-11-07,"Pell, Corwin",2025,True,UC Davis
+EIC-100389,Oyelaran Nils,"Thistlewood, Kenji",ACCT-1020,Super-resolution session (hour),Super-resolution,95.00,6,570.00,2023-01-25,2022-12-13,2022-12-14,2022-12-26,"Pell, Corwin",2023,True,UC Davis
+EIC-100390,Oyelaran Nils,"Thistlewood, Kenji",ACCT-1020,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2025-08-27,2025-07-23,2025-07-26,2025-07-28,"Pell, Corwin",2026,True,UC Davis
+EIC-100391,Oyelaran Nils,"Thistlewood, Kenji",ACCT-1020,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2025-05-04,2025-03-29,2025-03-30,2025-04-04,"Pell, Corwin",2025,True,UC Davis
+EIC-100392,Oyelaran Nils,"Thistlewood, Kenji",ACCT-1020,Super-resolution session (hour),Super-resolution,95.00,4,380.00,2022-09-17,2022-08-04,2022-08-07,2022-08-18,"Ridley, Juno",2023,True,UC Davis
+EIC-100393,Oyelaran Nils,"Thistlewood, Kenji",ACCT-1020,Confocal imaging (hour),Light microscopy,45.00,4,180.00,2026-09-28,2026-08-23,2026-08-25,2026-08-29,"Pell, Corwin",2027,True,UC Davis
+EIC-100394,Lachance Ezra,"Thistlewood, Kenji",ACCT-1020,Instrument training,Training,150.00,1,150.00,2024-07-08,2024-05-16,2024-05-19,2024-06-08,"Ridley, Juno",2024,True,UC Davis
+EIC-100395,Lachance Ezra,"Thistlewood, Kenji",ACCT-1020,Instrument training,Training,150.00,3,450.00,2024-08-27,2024-07-15,2024-07-16,2024-07-28,"Ridley, Juno",2025,True,UC Davis
+EIC-100396,Jablonski Nils,"Thistlewood, Kenji",ACCT-1020,Confocal imaging (hour),Light microscopy,45.00,6,270.00,2025-05-25,2025-04-18,2025-04-20,2025-04-25,"Pell, Corwin",2025,True,UC Davis
+EIC-100397,Oyelaran Nils,"Thistlewood, Kenji",ACCT-1020,Super-resolution session (hour),Super-resolution,95.00,6,570.00,2023-01-22,2022-12-13,2022-12-15,2022-12-23,"Pell, Corwin",2023,True,UC Davis
+EIC-100398,Jablonski Nils,"Thistlewood, Kenji",ACCT-1020,Light-sheet session (hour),Light microscopy,70.00,2,140.00,2025-02-20,2025-01-09,2025-01-12,2025-01-21,"Pell, Corwin",2025,True,UC Davis
+EIC-100399,Oyelaran Nils,"Thistlewood, Kenji",ACCT-1020,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2023-03-19,2023-02-08,2023-02-10,2023-02-17,"Ridley, Juno",2023,True,UC Davis
+EIC-100400,Lachance Ezra,"Thistlewood, Kenji",ACCT-1020,Image analysis consult (hour),Analysis,60.00,3,180.00,2026-08-03,2026-06-22,2026-06-23,2026-07-04,"Pell, Corwin",2027,True,UC Davis
+EIC-100401,Oyelaran Nils,"Thistlewood, Kenji",ACCT-1020,Confocal imaging (hour),Light microscopy,45.00,6,270.00,2024-06-27,2024-05-14,2024-05-17,2024-05-28,"Pell, Corwin",2024,True,UC Davis
+EIC-100402,Oyelaran Nils,"Thistlewood, Kenji",ACCT-1020,Electron microscopy grid prep,Electron microscopy,120.00,6,720.00,2025-01-07,2024-11-26,2024-11-28,2024-12-08,"Pell, Corwin",2025,True,UC Davis
+EIC-100403,Oyelaran Nils,"Thistlewood, Kenji",ACCT-1020,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2023-12-09,2023-10-25,2023-10-27,2023-11-09,"Ridley, Juno",2024,True,UC Davis
+EIC-100404,Oyelaran Nils,"Thistlewood, Kenji",ACCT-1020,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2024-09-20,2024-08-02,2024-08-02,2024-08-21,"Pell, Corwin",2025,True,UC Davis
+EIC-100405,Oyelaran Nils,"Thistlewood, Kenji",ACCT-1020,Instrument training,Training,150.00,2,300.00,2022-11-20,2022-10-05,2022-10-08,2022-10-21,"Pell, Corwin",2023,False,UC Davis
+EIC-100406,Oyelaran Nils,"Thistlewood, Kenji",ACCT-1020,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2026-05-12,2026-04-08,2026-04-11,2026-04-12,"Ridley, Juno",2026,True,UC Davis
+EIC-100407,Pradhan Ilya,"Underhill, Marisol",ACCT-1021,Electron microscopy grid prep,Electron microscopy,120.00,4,480.00,2025-10-22,2025-09-20,2025-09-20,2025-09-22,"Pell, Corwin",2026,True,UC Davis
+EIC-100408,Pradhan Ilya,"Underhill, Marisol",ACCT-1021,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2024-07-31,2024-06-24,2024-06-27,2024-07-01,"Pell, Corwin",2025,True,UC Davis
+EIC-100409,Pradhan Ilya,"Underhill, Marisol",ACCT-1021,Instrument training,Training,150.00,3,450.00,2023-12-03,2023-10-23,2023-10-25,2023-11-03,"Pell, Corwin",2024,False,UC Davis
+EIC-100410,Pradhan Ilya,"Underhill, Marisol",ACCT-1021,Instrument training,Training,150.00,1,150.00,2024-09-07,2024-08-03,2024-08-05,2024-08-08,"Pell, Corwin",2025,True,UC Davis
+EIC-100411,Pradhan Ilya,"Underhill, Marisol",ACCT-1021,Image analysis consult (hour),Analysis,60.00,3,180.00,2022-09-05,2022-08-06,2022-08-06,2022-08-06,"Pell, Corwin",2023,True,UC Davis
+EIC-100412,Pradhan Ilya,"Underhill, Marisol",ACCT-1021,Light-sheet session (hour),Light microscopy,70.00,4,280.00,2025-08-30,2025-07-24,2025-07-25,2025-07-31,"Ridley, Juno",2026,True,UC Davis
+EIC-100413,Pradhan Ilya,"Underhill, Marisol",ACCT-1021,Instrument training,Training,150.00,2,300.00,2024-04-16,2024-03-11,2024-03-11,2024-03-17,"Pell, Corwin",2024,False,UC Davis
+EIC-100414,Pradhan Ilya,"Underhill, Marisol",ACCT-1021,Confocal imaging (hour),Light microscopy,45.00,3,135.00,2024-04-30,2024-03-21,2024-03-21,2024-03-31,"Pell, Corwin",2024,True,UC Davis
+EIC-100415,Pradhan Ilya,"Underhill, Marisol",ACCT-1021,Super-resolution session (hour),Super-resolution,95.00,6,570.00,2026-04-22,2026-03-05,2026-03-08,2026-03-23,"Pell, Corwin",2026,True,UC Davis
+EIC-100416,Pradhan Ilya,"Underhill, Marisol",ACCT-1021,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2026-09-23,2026-08-20,2026-08-21,2026-08-24,"Ridley, Juno",2027,True,UC Davis
+EIC-100417,Pradhan Ilya,"Underhill, Marisol",ACCT-1021,Image analysis consult (hour),Analysis,60.00,1,60.00,2025-02-27,2025-01-27,2025-01-27,2025-01-28,"Pell, Corwin",2025,True,UC Davis
+EIC-100418,Pradhan Ilya,"Underhill, Marisol",ACCT-1021,Instrument training,Training,150.00,1,150.00,2025-07-30,2025-06-17,2025-06-17,2025-06-30,"Ridley, Juno",2025,False,UC Davis
+EIC-100419,Pradhan Ilya,"Underhill, Marisol",ACCT-1021,Super-resolution session (hour),Super-resolution,95.00,2,190.00,2022-09-06,2022-07-31,2022-07-31,2022-08-07,"Pell, Corwin",2023,True,UC Davis
+EIC-100420,Pradhan Ilya,"Underhill, Marisol",ACCT-1021,Instrument training,Training,150.00,3,450.00,2025-12-27,2025-11-25,2025-11-26,2025-11-27,"Ridley, Juno",2026,True,UC Davis
+EIC-100421,Pradhan Ilya,"Underhill, Marisol",ACCT-1021,Electron microscopy grid prep,Electron microscopy,120.00,6,720.00,2022-09-01,2022-07-13,2022-07-16,2022-08-02,"Ridley, Juno",2023,True,UC Davis
+EIC-100422,Pradhan Ilya,"Underhill, Marisol",ACCT-1021,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2026-09-10,2026-07-28,2026-07-31,2026-08-11,"Ridley, Juno",2027,True,UC Davis
+EIC-100423,Pradhan Ilya,"Underhill, Marisol",ACCT-1021,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2024-04-21,2024-03-02,2024-03-02,2024-03-22,"Pell, Corwin",2024,True,UC Davis
+EIC-100424,Mbeki-Rowe Gil,"Vanterpool, Hugo",ACCT-1022,Electron microscopy grid prep,Electron microscopy,120.00,4,480.00,2023-03-15,2023-02-12,2023-02-13,2023-02-13,"Pell, Corwin",2023,True,UC Davis
+EIC-100425,Mbeki-Rowe Gil,"Vanterpool, Hugo",ACCT-1022,Super-resolution session (hour),Super-resolution,95.00,3,285.00,2024-05-23,2024-04-21,2024-04-23,2024-04-23,"Pell, Corwin",2024,True,UC Davis
+EIC-100426,Abara Nils,"Vanterpool, Hugo",ACCT-1022,Super-resolution session (hour),Super-resolution,95.00,2,190.00,2023-08-07,2023-06-21,2023-06-21,2023-07-08,"Ridley, Juno",2024,True,UC Davis
+EIC-100427,Abara Nils,"Vanterpool, Hugo",ACCT-1022,Instrument training,Training,150.00,1,150.00,2026-02-01,2025-12-19,2025-12-20,2026-01-02,"Ridley, Juno",2026,False,UC Davis
+EIC-100428,Abara Nils,"Vanterpool, Hugo",ACCT-1022,Instrument training,Training,150.00,6,900.00,2023-11-13,2023-10-01,2023-10-04,2023-10-14,"Pell, Corwin",2024,False,UC Davis
+EIC-100429,Mbeki-Rowe Gil,"Vanterpool, Hugo",ACCT-1022,Confocal imaging (hour),Light microscopy,45.00,2,90.00,2026-09-15,2026-08-11,2026-08-14,2026-08-16,"Ridley, Juno",2027,True,UC Davis
+EIC-100430,Abara Nils,"Vanterpool, Hugo",ACCT-1022,Instrument training,Training,150.00,4,600.00,2026-03-09,2026-01-17,2026-01-20,2026-02-07,"Pell, Corwin",2026,False,UC Davis
+EIC-100431,Mbeki-Rowe Gil,"Vanterpool, Hugo",ACCT-1022,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2022-09-18,2022-07-31,2022-08-01,2022-08-19,"Ridley, Juno",2023,True,UC Davis
+EIC-100432,Mbeki-Rowe Gil,"Vanterpool, Hugo",ACCT-1022,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2024-12-06,2024-10-23,2024-10-25,2024-11-06,"Ridley, Juno",2025,True,UC Davis
+EIC-100433,Abara Nils,"Vanterpool, Hugo",ACCT-1022,Light-sheet session (hour),Light microscopy,70.00,3,210.00,2026-05-02,2026-03-17,2026-03-17,2026-04-02,"Ridley, Juno",2026,True,UC Davis
+EIC-100434,Abara Nils,"Vanterpool, Hugo",ACCT-1022,Instrument training,Training,150.00,3,450.00,2022-08-05,2022-07-01,2022-07-04,2022-07-06,"Ridley, Juno",2023,False,UC Davis
+EIC-100435,Abara Nils,"Vanterpool, Hugo",ACCT-1022,Super-resolution session (hour),Super-resolution,95.00,6,570.00,2026-09-15,2026-08-05,2026-08-08,2026-08-16,"Pell, Corwin",2027,True,UC Davis
+EIC-100436,Abara Nils,"Vanterpool, Hugo",ACCT-1022,Electron microscopy grid prep,Electron microscopy,120.00,4,480.00,2026-07-30,2026-06-09,2026-06-12,2026-06-30,"Ridley, Juno",2026,True,UC Davis
+EIC-100437,Mbeki-Rowe Gil,"Vanterpool, Hugo",ACCT-1022,Light-sheet session (hour),Light microscopy,70.00,4,280.00,2022-08-19,2022-07-12,2022-07-15,2022-07-20,"Ridley, Juno",2023,True,UC Davis
+EIC-100438,Mbeki-Rowe Cyrus,"Whitcombe, Anika",ACCT-1023,Electron microscopy grid prep,Electron microscopy,120.00,6,720.00,2026-06-28,2026-05-17,2026-05-19,2026-05-29,"Pell, Corwin",2026,True,UC Davis
+EIC-100439,Pradhan Bo,"Whitcombe, Anika",ACCT-1023,Confocal imaging (hour),Light microscopy,45.00,4,180.00,2024-10-14,2024-09-06,2024-09-07,2024-09-14,"Ridley, Juno",2025,True,UC Davis
+EIC-100440,Mbeki-Rowe Cyrus,"Whitcombe, Anika",ACCT-1023,Image analysis consult (hour),Analysis,60.00,1,60.00,2023-09-24,2023-08-08,2023-08-09,2023-08-25,"Ridley, Juno",2024,True,UC Davis
+EIC-100441,Fennimore Ada,"Whitcombe, Anika",ACCT-1023,Image analysis consult (hour),Analysis,60.00,2,120.00,2024-02-23,2024-01-08,2024-01-10,2024-01-24,"Pell, Corwin",2024,True,UC Davis
+EIC-100442,Pradhan Bo,"Whitcombe, Anika",ACCT-1023,Super-resolution session (hour),Super-resolution,95.00,2,190.00,2023-03-25,2023-02-10,2023-02-12,2023-02-23,"Ridley, Juno",2023,True,UC Davis
+EIC-100443,Mbeki-Rowe Cyrus,"Whitcombe, Anika",ACCT-1023,Confocal imaging (hour),Light microscopy,45.00,6,270.00,2025-12-05,2025-10-19,2025-10-20,2025-11-05,"Ridley, Juno",2026,True,UC Davis
+EIC-100444,Gulbransen Jude,"Yarborough, Teodor",ACCT-1024,Light-sheet session (hour),Light microscopy,70.00,2,140.00,2022-12-30,2022-11-28,2022-11-29,2022-11-30,"Ridley, Juno",2023,True,UC Davis
+EIC-100445,Gulbransen Jude,"Yarborough, Teodor",ACCT-1024,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2025-08-21,2025-07-14,2025-07-17,2025-07-22,"Pell, Corwin",2026,True,UC Davis
+EIC-100446,Gulbransen Jude,"Yarborough, Teodor",ACCT-1024,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2026-09-07,2026-07-23,2026-07-24,2026-08-08,"Ridley, Juno",2027,True,UC Davis
+EIC-100447,Gulbransen Jude,"Yarborough, Teodor",ACCT-1024,Confocal imaging (hour),Light microscopy,45.00,2,90.00,2025-03-17,2025-02-12,2025-02-12,2025-02-15,"Ridley, Juno",2025,True,UC Davis
+EIC-100448,Gulbransen Jude,"Yarborough, Teodor",ACCT-1024,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2023-07-30,2023-06-12,2023-06-12,2023-06-30,"Ridley, Juno",2023,True,UC Davis
+EIC-100449,Gulbransen Jude,"Yarborough, Teodor",ACCT-1024,Super-resolution session (hour),Super-resolution,95.00,2,190.00,2023-05-10,2023-03-27,2023-03-29,2023-04-10,"Pell, Corwin",2023,True,UC Davis
+EIC-100450,Gulbransen Jude,"Yarborough, Teodor",ACCT-1024,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2024-08-08,2024-06-28,2024-06-28,2024-07-09,"Pell, Corwin",2025,True,UC Davis
+EIC-100451,Gulbransen Jude,"Yarborough, Teodor",ACCT-1024,Instrument training,Training,150.00,1,150.00,2022-11-07,2022-09-29,2022-09-29,2022-10-08,"Ridley, Juno",2023,False,UC Davis
+EIC-100452,Gulbransen Jude,"Yarborough, Teodor",ACCT-1024,Instrument training,Training,150.00,1,150.00,2026-03-17,2026-01-23,2026-01-26,2026-02-15,"Pell, Corwin",2026,False,UC Davis
+EIC-100453,Gulbransen Jude,"Yarborough, Teodor",ACCT-1024,Super-resolution session (hour),Super-resolution,95.00,2,190.00,2024-03-11,2024-01-26,2024-01-29,2024-02-10,"Pell, Corwin",2024,True,UC Davis
+EIC-100454,Gulbransen Jude,"Yarborough, Teodor",ACCT-1024,Light-sheet session (hour),Light microscopy,70.00,6,420.00,2023-10-02,2023-08-23,2023-08-25,2023-09-02,"Ridley, Juno",2024,True,UC Davis
+EIC-100455,Gulbransen Jude,"Yarborough, Teodor",ACCT-1024,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2023-02-07,2023-01-01,2023-01-01,2023-01-08,"Ridley, Juno",2023,True,UC Davis
+EIC-100456,Gulbransen Jude,"Yarborough, Teodor",ACCT-1024,Confocal imaging (hour),Light microscopy,45.00,6,270.00,2023-06-16,2023-05-08,2023-05-08,2023-05-17,"Ridley, Juno",2023,True,UC Davis
+EIC-100457,Gulbransen Jude,"Yarborough, Teodor",ACCT-1024,Image analysis consult (hour),Analysis,60.00,3,180.00,2026-11-13,2026-10-02,2026-10-04,2026-10-14,"Pell, Corwin",2027,True,UC Davis
+EIC-100458,Gulbransen Jude,"Yarborough, Teodor",ACCT-1024,Electron microscopy grid prep,Electron microscopy,120.00,4,480.00,2025-03-04,2025-01-19,2025-01-22,2025-02-02,"Pell, Corwin",2025,True,UC Davis
+EIC-100459,Gulbransen Jude,"Yarborough, Teodor",ACCT-1024,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2026-05-19,2026-04-13,2026-04-16,2026-04-19,"Ridley, Juno",2026,True,UC Davis
+EIC-100460,Gulbransen Jude,"Yarborough, Teodor",ACCT-1024,Confocal imaging (hour),Light microscopy,45.00,2,90.00,2025-07-15,2025-06-07,2025-06-08,2025-06-15,"Pell, Corwin",2025,True,UC Davis
+EIC-100461,Gulbransen Jude,"Yarborough, Teodor",ACCT-1024,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2026-06-14,2026-05-10,2026-05-11,2026-05-15,"Pell, Corwin",2026,True,UC Davis
+EIC-100462,Gulbransen Jude,"Yarborough, Teodor",ACCT-1024,Image analysis consult (hour),Analysis,60.00,1,60.00,2026-09-04,2026-07-28,2026-07-29,2026-08-05,"Pell, Corwin",2027,True,UC Davis
+EIC-100463,Haddix Mina,"Zelenko, Farah",ACCT-1025,Image analysis consult (hour),Analysis,60.00,2,120.00,2026-07-14,2026-06-12,2026-06-14,2026-06-14,"Ridley, Juno",2026,True,UC Davis
+EIC-100464,Haddix Mina,"Zelenko, Farah",ACCT-1025,Electron microscopy grid prep,Electron microscopy,120.00,6,720.00,2026-01-09,2025-12-02,2025-12-02,2025-12-10,"Pell, Corwin",2026,True,UC Davis
+EIC-100465,Haddix Mina,"Zelenko, Farah",ACCT-1025,Confocal imaging (hour),Light microscopy,45.00,3,135.00,2022-11-05,2022-09-28,2022-09-28,2022-10-06,"Pell, Corwin",2023,True,UC Davis
+EIC-100466,Haddix Mina,"Zelenko, Farah",ACCT-1025,Instrument training,Training,150.00,4,600.00,2025-04-07,2025-03-01,2025-03-03,2025-03-08,"Pell, Corwin",2025,True,UC Davis
+EIC-100467,Haddix Mina,"Zelenko, Farah",ACCT-1025,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2025-07-19,2025-06-15,2025-06-16,2025-06-19,"Pell, Corwin",2025,True,UC Davis
+EIC-100468,Haddix Mina,"Zelenko, Farah",ACCT-1025,Confocal imaging (hour),Light microscopy,45.00,3,135.00,2025-07-19,2025-06-06,2025-06-06,2025-06-19,"Ridley, Juno",2025,True,UC Davis
+EIC-100469,Haddix Mina,"Zelenko, Farah",ACCT-1025,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2023-06-19,2023-05-13,2023-05-14,2023-05-20,"Pell, Corwin",2023,True,UC Davis
+EIC-100470,Haddix Mina,"Zelenko, Farah",ACCT-1025,Instrument training,Training,150.00,1,150.00,2024-08-15,2024-07-08,2024-07-11,2024-07-16,"Pell, Corwin",2025,True,UC Davis
+EIC-100471,Haddix Mina,"Zelenko, Farah",ACCT-1025,Confocal imaging (hour),Light microscopy,45.00,6,270.00,2024-06-13,2024-05-07,2024-05-09,2024-05-14,"Pell, Corwin",2024,True,UC Davis
+EIC-100472,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Super-resolution session (hour),Super-resolution,95.00,2,190.00,2024-12-31,2024-11-28,2024-11-29,2024-12-01,"Pell, Corwin",2025,True,UC Davis
+EIC-100473,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Super-resolution session (hour),Super-resolution,95.00,6,570.00,2023-07-27,2023-06-06,2023-06-07,2023-06-27,"Pell, Corwin",2023,True,UC Davis
+EIC-100474,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Confocal imaging (hour),Light microscopy,45.00,2,90.00,2023-05-31,2023-04-20,2023-04-21,2023-05-01,"Ridley, Juno",2023,True,UC Davis
+EIC-100475,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Image analysis consult (hour),Analysis,60.00,6,360.00,2024-12-10,2024-11-04,2024-11-04,2024-11-10,"Pell, Corwin",2025,True,UC Davis
+EIC-100476,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Image analysis consult (hour),Analysis,60.00,6,360.00,2022-12-14,2022-10-31,2022-10-31,2022-11-14,"Ridley, Juno",2023,True,UC Davis
+EIC-100477,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Image analysis consult (hour),Analysis,60.00,6,360.00,2023-02-27,2023-01-17,2023-01-20,2023-01-28,"Ridley, Juno",2023,True,UC Davis
+EIC-100478,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2025-10-06,2025-08-18,2025-08-19,2025-09-06,"Pell, Corwin",2026,True,UC Davis
+EIC-100479,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2023-08-30,2023-07-22,2023-07-24,2023-07-31,"Ridley, Juno",2024,True,UC Davis
+EIC-100480,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Confocal imaging (hour),Light microscopy,45.00,4,180.00,2026-03-08,2026-01-29,2026-01-29,2026-02-06,"Ridley, Juno",2026,True,UC Davis
+EIC-100481,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Instrument training,Training,150.00,2,300.00,2026-01-21,2025-12-17,2025-12-18,2025-12-22,"Ridley, Juno",2026,False,UC Davis
+EIC-100482,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Confocal imaging (hour),Light microscopy,45.00,2,90.00,2026-07-26,2026-06-20,2026-06-21,2026-06-26,"Pell, Corwin",2026,True,UC Davis
+EIC-100483,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Light-sheet session (hour),Light microscopy,70.00,4,280.00,2025-01-01,2024-11-20,2024-11-22,2024-12-02,"Pell, Corwin",2025,True,UC Davis
+EIC-100484,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Image analysis consult (hour),Analysis,60.00,6,360.00,2023-06-20,2023-05-03,2023-05-05,2023-05-21,"Pell, Corwin",2023,True,UC Davis
+EIC-100485,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Image analysis consult (hour),Analysis,60.00,3,180.00,2023-10-06,2023-08-30,2023-08-31,2023-09-06,"Ridley, Juno",2024,True,UC Davis
+EIC-100486,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Image analysis consult (hour),Analysis,60.00,2,120.00,2026-07-07,2026-05-30,2026-06-01,2026-06-07,"Pell, Corwin",2026,True,UC Davis
+EIC-100487,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2025-11-19,2025-10-18,2025-10-18,2025-10-20,"Pell, Corwin",2026,True,UC Davis
+EIC-100488,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Instrument training,Training,150.00,1,150.00,2026-05-10,2026-04-06,2026-04-08,2026-04-10,"Pell, Corwin",2026,False,UC Davis
+EIC-100489,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2023-05-12,2023-03-27,2023-03-30,2023-04-12,"Ridley, Juno",2023,True,UC Davis
+EIC-100490,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Instrument training,Training,150.00,6,900.00,2025-02-25,2025-01-23,2025-01-26,2025-01-26,"Pell, Corwin",2025,True,UC Davis
+EIC-100491,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2026-02-20,2026-01-08,2026-01-11,2026-01-21,"Ridley, Juno",2026,True,UC Davis
+EIC-100492,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Instrument training,Training,150.00,1,150.00,2024-10-18,2024-09-02,2024-09-05,2024-09-18,"Pell, Corwin",2025,True,UC Davis
+EIC-100493,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2025-02-11,2025-01-06,2025-01-06,2025-01-12,"Pell, Corwin",2025,True,UC Davis
+EIC-100494,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Instrument training,Training,150.00,6,900.00,2024-02-21,2024-01-02,2024-01-04,2024-01-22,"Pell, Corwin",2024,False,UC Davis
+EIC-100495,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Image analysis consult (hour),Analysis,60.00,1,60.00,2023-08-18,2023-06-30,2023-07-03,2023-07-19,"Ridley, Juno",2024,True,UC Davis
+EIC-100496,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Instrument training,Training,150.00,2,300.00,2026-11-04,2026-09-24,2026-09-24,2026-10-05,"Pell, Corwin",2027,False,UC Davis
+EIC-100497,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Super-resolution session (hour),Super-resolution,95.00,4,380.00,2024-08-07,2024-06-21,2024-06-21,2024-07-08,"Ridley, Juno",2025,True,UC Davis
+EIC-100498,Delacroix Mina,"Ashdown, Ravi",ACCT-1026,Instrument training,Training,150.00,1,150.00,2024-02-07,2023-12-26,2023-12-27,2024-01-08,"Ridley, Juno",2024,True,UC Davis
+EIC-100499,Gulbransen Bo,"Brightwater, Lena",,Super-resolution session (hour),Super-resolution,95.00,4,380.00,2025-02-27,2025-01-22,2025-01-23,2025-01-28,"Ridley, Juno",2025,True,Ext-UC
+EIC-100500,Gulbransen Bo,"Brightwater, Lena",,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2023-09-19,2023-07-29,2023-07-31,2023-08-20,"Ridley, Juno",2024,True,Ext-UC
+EIC-100501,Gulbransen Bo,"Brightwater, Lena",,Super-resolution session (hour),Super-resolution,95.00,3,285.00,2023-06-01,2023-04-11,2023-04-14,2023-05-02,"Ridley, Juno",2023,True,Ext-UC
+EIC-100502,Gulbransen Bo,"Brightwater, Lena",,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2023-12-22,2023-11-18,2023-11-18,2023-11-22,"Ridley, Juno",2024,True,Ext-UC
+EIC-100503,Gulbransen Bo,"Brightwater, Lena",,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2023-06-24,2023-05-12,2023-05-15,2023-05-25,"Ridley, Juno",2023,True,Ext-UC
+EIC-100504,Mbeki-Rowe Ilya,"Copperfield, Mateo",,Image analysis consult (hour),Analysis,60.00,4,240.00,2023-02-22,2023-01-16,2023-01-17,2023-01-23,"Ridley, Juno",2023,True,Ext-UC
+EIC-100505,Oyelaran Lior,"Copperfield, Mateo",,Instrument training,Training,150.00,4,600.00,2025-10-06,2025-08-24,2025-08-24,2025-09-06,"Pell, Corwin",2026,True,Ext-UC
+EIC-100506,Ilunga Ezra,"Dunmore, Signe",,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2023-02-03,2022-12-25,2022-12-26,2023-01-04,"Pell, Corwin",2023,True,Ext-UC
+EIC-100507,Gulbransen Bo,"Elsworth, Tariq",,Image analysis consult (hour),Analysis,87.00,4,348.00,2022-08-20,2022-07-08,2022-07-11,2022-07-21,"Ridley, Juno",2023,True,Ext-NP
+EIC-100508,Gulbransen Bo,"Elsworth, Tariq",,Light-sheet session (hour),Light microscopy,101.50,4,406.00,2023-09-22,2023-08-08,2023-08-09,2023-08-23,"Pell, Corwin",2024,True,Ext-NP
+EIC-100509,Gulbransen Bo,"Elsworth, Tariq",,Instrument training,Training,217.50,4,870.00,2024-06-14,2024-04-25,2024-04-27,2024-05-15,"Ridley, Juno",2024,True,Ext-NP
+EIC-100510,Gulbransen Bo,"Elsworth, Tariq",,Image analysis consult (hour),Analysis,87.00,2,174.00,2026-11-12,2026-10-02,2026-10-04,2026-10-13,"Pell, Corwin",2027,True,Ext-NP
+EIC-100511,Mbeki-Rowe Ilya,"Elsworth, Tariq",,Light-sheet session (hour),Light microscopy,101.50,1,101.50,2025-03-15,2025-02-04,2025-02-05,2025-02-13,"Ridley, Juno",2025,True,Ext-NP
+EIC-100512,Mbeki-Rowe Ilya,"Elsworth, Tariq",,Confocal imaging (hour),Light microscopy,65.25,2,130.50,2025-08-18,2025-07-07,2025-07-07,2025-07-19,"Ridley, Juno",2026,True,Ext-NP
+EIC-100513,Gulbransen Bo,"Elsworth, Tariq",,Light-sheet session (hour),Light microscopy,101.50,4,406.00,2024-08-22,2024-07-05,2024-07-08,2024-07-23,"Pell, Corwin",2025,True,Ext-NP
+EIC-100514,Gulbransen Bo,"Elsworth, Tariq",,Light-sheet session (hour),Light microscopy,101.50,1,101.50,2024-02-20,2024-01-06,2024-01-06,2024-01-21,"Pell, Corwin",2024,True,Ext-NP
+EIC-100515,Mbeki-Rowe Ilya,"Elsworth, Tariq",,Super-resolution session (hour),Super-resolution,137.75,1,137.75,2022-10-24,2022-09-03,2022-09-06,2022-09-24,"Pell, Corwin",2023,True,Ext-NP
+EIC-100516,Mbeki-Rowe Ilya,"Elsworth, Tariq",,Super-resolution session (hour),Super-resolution,137.75,3,413.25,2023-05-22,2023-04-10,2023-04-12,2023-04-22,"Ridley, Juno",2023,True,Ext-NP
+EIC-100517,Mbeki-Rowe Ilya,"Elsworth, Tariq",,Instrument training,Training,217.50,3,652.50,2026-07-14,2026-05-25,2026-05-28,2026-06-14,"Ridley, Juno",2026,True,Ext-NP
+EIC-100518,Gulbransen Bo,"Elsworth, Tariq",,Image analysis consult (hour),Analysis,87.00,4,348.00,2025-08-10,2025-06-20,2025-06-22,2025-07-11,"Pell, Corwin",2026,True,Ext-NP
+EIC-100519,Gulbransen Bo,"Elsworth, Tariq",,Instrument training,Training,217.50,3,652.50,2024-06-24,2024-05-08,2024-05-09,2024-05-25,"Pell, Corwin",2024,True,Ext-NP
+EIC-100520,Mbeki-Rowe Ilya,"Elsworth, Tariq",,Confocal imaging (hour),Light microscopy,65.25,1,65.25,2025-09-07,2025-07-25,2025-07-27,2025-08-08,"Pell, Corwin",2026,True,Ext-NP
+EIC-100521,Gulbransen Bo,"Elsworth, Tariq",,Electron microscopy grid prep,Electron microscopy,174.00,2,348.00,2025-12-02,2025-11-02,2025-11-02,2025-11-02,"Ridley, Juno",2026,True,Ext-NP
+EIC-100522,Mbeki-Rowe Ilya,"Elsworth, Tariq",,Light-sheet session (hour),Light microscopy,101.50,4,406.00,2024-01-18,2023-12-15,2023-12-17,2023-12-19,"Pell, Corwin",2024,True,Ext-NP
+EIC-100523,Mbeki-Rowe Ilya,"Elsworth, Tariq",,Super-resolution session (hour),Super-resolution,137.75,2,275.50,2024-02-27,2024-01-05,2024-01-08,2024-01-28,"Pell, Corwin",2024,True,Ext-NP
+EIC-100524,Gulbransen Bo,"Elsworth, Tariq",,Confocal imaging (hour),Light microscopy,65.25,1,65.25,2023-12-03,2023-10-12,2023-10-15,2023-11-03,"Pell, Corwin",2024,True,Ext-NP
+EIC-100525,Gulbransen Bo,"Elsworth, Tariq",,Image analysis consult (hour),Analysis,87.00,1,87.00,2025-02-09,2024-12-18,2024-12-21,2025-01-10,"Pell, Corwin",2025,True,Ext-NP
+EIC-100526,Oyelaran Ada,"Foxhall, Greta",,Confocal imaging (hour),Light microscopy,65.25,1,65.25,2023-12-06,2023-11-01,2023-11-04,2023-11-06,"Ridley, Juno",2024,True,Ext-NP
+EIC-100527,Oyelaran Ada,"Foxhall, Greta",,Super-resolution session (hour),Super-resolution,137.75,1,137.75,2023-04-15,2023-02-23,2023-02-24,2023-03-16,"Ridley, Juno",2023,True,Ext-NP
+EIC-100528,Ilunga Mina,"Foxhall, Greta",,Super-resolution session (hour),Super-resolution,137.75,2,275.50,2023-11-20,2023-10-09,2023-10-12,2023-10-21,"Ridley, Juno",2024,True,Ext-NP
+EIC-100529,Ilunga Mina,"Foxhall, Greta",,Instrument training,Training,217.50,1,217.50,2024-11-04,2024-09-21,2024-09-21,2024-10-05,"Ridley, Juno",2025,True,Ext-NP
+EIC-100530,Ilunga Mina,"Foxhall, Greta",,Confocal imaging (hour),Light microscopy,65.25,3,195.75,2025-06-24,2025-05-14,2025-05-14,2025-05-25,"Ridley, Juno",2025,True,Ext-NP
+EIC-100531,Ilunga Mina,"Foxhall, Greta",,Super-resolution session (hour),Super-resolution,137.75,2,275.50,2024-04-09,2024-03-01,2024-03-01,2024-03-10,"Pell, Corwin",2024,True,Ext-NP
+EIC-100532,Oyelaran Ada,"Foxhall, Greta",,Confocal imaging (hour),Light microscopy,65.25,4,261.00,2026-08-25,2026-07-21,2026-07-24,2026-07-26,"Pell, Corwin",2027,True,Ext-NP
+EIC-100533,Ilunga Mina,"Foxhall, Greta",,Electron microscopy grid prep,Electron microscopy,174.00,1,174.00,2025-07-01,2025-05-11,2025-05-12,2025-06-01,"Pell, Corwin",2025,True,Ext-NP
+EIC-100534,Ilunga Mina,"Foxhall, Greta",,Image analysis consult (hour),Analysis,87.00,4,348.00,2025-09-18,2025-08-12,2025-08-14,2025-08-19,"Ridley, Juno",2026,True,Ext-NP
+EIC-100535,Fennimore Kai,"Foxhall, Greta",,Super-resolution session (hour),Super-resolution,137.75,6,826.50,2023-11-09,2023-09-22,2023-09-23,2023-10-10,"Ridley, Juno",2024,True,Ext-NP
+EIC-100536,Oyelaran Ada,"Foxhall, Greta",,Light-sheet session (hour),Light microscopy,101.50,4,406.00,2026-08-07,2026-07-02,2026-07-04,2026-07-08,"Ridley, Juno",2027,True,Ext-NP
+EIC-100537,Fennimore Kai,"Foxhall, Greta",,Electron microscopy grid prep,Electron microscopy,174.00,1,174.00,2023-11-02,2023-09-12,2023-09-15,2023-10-03,"Ridley, Juno",2024,True,Ext-NP
+EIC-100538,Fennimore Kai,"Foxhall, Greta",,Image analysis consult (hour),Analysis,87.00,6,522.00,2024-04-11,2024-02-21,2024-02-23,2024-03-12,"Pell, Corwin",2024,True,Ext-NP
+EIC-100539,Fennimore Kai,"Foxhall, Greta",,Electron microscopy grid prep,Electron microscopy,174.00,1,174.00,2022-08-21,2022-07-09,2022-07-12,2022-07-22,"Pell, Corwin",2023,True,Ext-NP
+EIC-100540,Fennimore Kai,"Foxhall, Greta",,Instrument training,Training,217.50,1,217.50,2025-05-04,2025-03-18,2025-03-18,2025-04-04,"Ridley, Juno",2025,True,Ext-NP
+EIC-100541,Ilunga Mina,"Foxhall, Greta",,Confocal imaging (hour),Light microscopy,65.25,3,195.75,2025-10-31,2025-09-22,2025-09-23,2025-10-01,"Pell, Corwin",2026,True,Ext-NP
+EIC-100542,Ilunga Mina,"Foxhall, Greta",,Confocal imaging (hour),Light microscopy,65.25,6,391.50,2025-02-27,2025-01-12,2025-01-12,2025-01-28,"Ridley, Juno",2025,True,Ext-NP
+EIC-100543,Brandvold Kai,Coastal Biotech Inc,,Image analysis consult (hour),Analysis,126.00,6,756.00,2026-02-15,2026-01-14,2026-01-16,2026-01-16,"Pell, Corwin",2026,True,Ext-FP
+EIC-100544,Brandvold Kai,Coastal Biotech Inc,,Image analysis consult (hour),Analysis,126.00,3,378.00,2024-11-04,2024-09-30,2024-09-30,2024-10-05,"Pell, Corwin",2025,True,Ext-FP
+EIC-100545,Brandvold Kai,Coastal Biotech Inc,,Electron microscopy grid prep,Electron microscopy,252.00,6,1512.00,2022-08-19,2022-07-19,2022-07-19,2022-07-20,"Pell, Corwin",2023,True,Ext-FP
+EIC-100546,Brandvold Kai,Coastal Biotech Inc,,Instrument training,Training,315.00,2,630.00,2026-06-06,2026-05-02,2026-05-05,2026-05-07,"Pell, Corwin",2026,False,Ext-FP
+EIC-100547,Kowalczyk Ezra,Coastal Biotech Inc,,Electron microscopy grid prep,Electron microscopy,252.00,6,1512.00,2024-02-08,2024-01-06,2024-01-07,2024-01-09,"Ridley, Juno",2024,True,Ext-FP
+EIC-100548,Brandvold Kai,Coastal Biotech Inc,,Confocal imaging (hour),Light microscopy,94.50,3,283.50,2023-02-05,2023-01-05,2023-01-05,2023-01-06,"Pell, Corwin",2023,True,Ext-FP
+EIC-100549,Kowalczyk Ezra,Coastal Biotech Inc,,Light-sheet session (hour),Light microscopy,147.00,4,588.00,2022-12-10,2022-11-02,2022-11-03,2022-11-10,"Ridley, Juno",2023,True,Ext-FP
+EIC-100550,Kowalczyk Ezra,Coastal Biotech Inc,,Image analysis consult (hour),Analysis,126.00,6,756.00,2023-11-27,2023-10-26,2023-10-27,2023-10-28,"Pell, Corwin",2024,True,Ext-FP
+EIC-100551,Brandvold Kai,Coastal Biotech Inc,,Instrument training,Training,315.00,1,315.00,2023-02-09,2022-12-22,2022-12-23,2023-01-10,"Ridley, Juno",2023,True,Ext-FP
+EIC-100552,Brandvold Kai,Coastal Biotech Inc,,Instrument training,Training,315.00,1,315.00,2023-06-02,2023-04-17,2023-04-19,2023-05-03,"Ridley, Juno",2023,False,Ext-FP
+EIC-100553,Brandvold Kai,Coastal Biotech Inc,,Electron microscopy grid prep,Electron microscopy,252.00,6,1512.00,2023-06-27,2023-05-10,2023-05-13,2023-05-28,"Ridley, Juno",2023,True,Ext-FP
+EIC-100554,Brandvold Kai,Coastal Biotech Inc,,Image analysis consult (hour),Analysis,126.00,1,126.00,2024-08-14,2024-07-14,2024-07-15,2024-07-15,"Pell, Corwin",2025,True,Ext-FP
+EIC-100555,Kowalczyk Ezra,Coastal Biotech Inc,,Instrument training,Training,315.00,4,1260.00,2022-10-11,2022-09-01,2022-09-03,2022-09-11,"Ridley, Juno",2023,False,Ext-FP
+EIC-100556,Kowalczyk Ezra,Coastal Biotech Inc,,Image analysis consult (hour),Analysis,126.00,6,756.00,2023-08-24,2023-07-17,2023-07-17,2023-07-25,"Ridley, Juno",2024,True,Ext-FP
+EIC-100557,Kowalczyk Ezra,Coastal Biotech Inc,,Light-sheet session (hour),Light microscopy,147.00,3,441.00,2026-10-27,2026-09-17,2026-09-20,2026-09-27,"Ridley, Juno",2027,True,Ext-FP
+EIC-100558,Mbeki-Rowe Pax,"Larkspur, Noor",,Super-resolution session (hour),Super-resolution,199.50,1,199.50,2025-03-02,2025-01-24,2025-01-24,2025-01-31,"Pell, Corwin",2025,True,Ext-FP
+EIC-100559,Delacroix Jude,"Larkspur, Noor",,Light-sheet session (hour),Light microscopy,147.00,1,147.00,2025-08-26,2025-07-06,2025-07-07,2025-07-27,"Ridley, Juno",2026,True,Ext-FP
+EIC-100560,Mbeki-Rowe Pax,"Larkspur, Noor",,Electron microscopy grid prep,Electron microscopy,252.00,1,252.00,2026-01-22,2025-12-05,2025-12-06,2025-12-23,"Pell, Corwin",2026,True,Ext-FP
+EIC-100561,Delacroix Jude,"Larkspur, Noor",,Confocal imaging (hour),Light microscopy,94.50,6,567.00,2023-02-08,2022-12-24,2022-12-24,2023-01-09,"Ridley, Juno",2023,True,Ext-FP
+EIC-100562,Mbeki-Rowe Pax,"Larkspur, Noor",,Super-resolution session (hour),Super-resolution,199.50,2,399.00,2024-06-07,2024-05-01,2024-05-02,2024-05-08,"Pell, Corwin",2024,True,Ext-FP
+EIC-100563,Jablonski Gil,"Larkspur, Noor",,Light-sheet session (hour),Light microscopy,147.00,3,441.00,2023-07-17,2023-06-17,2023-06-17,2023-06-17,"Ridley, Juno",2023,True,Ext-FP
+EIC-100564,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Light-sheet session (hour),Light microscopy,70.00,2,140.00,2026-11-18,2026-10-01,2026-10-04,2026-10-19,"Ridley, Juno",2027,True,UC Davis
+EIC-100565,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Image analysis consult (hour),Analysis,60.00,1,60.00,2024-12-14,2024-11-03,2024-11-06,2024-11-14,"Pell, Corwin",2025,True,UC Davis
+EIC-100566,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Electron microscopy grid prep,Electron microscopy,120.00,2,240.00,2024-06-01,2024-04-19,2024-04-19,2024-05-02,"Pell, Corwin",2024,True,UC Davis
+EIC-100567,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Image analysis consult (hour),Analysis,60.00,1,60.00,2024-08-31,2024-07-15,2024-07-17,2024-08-01,"Ridley, Juno",2025,True,UC Davis
+EIC-100568,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Electron microscopy grid prep,Electron microscopy,120.00,1,120.00,2025-06-19,2025-05-09,2025-05-09,2025-05-20,"Ridley, Juno",2025,True,UC Davis
+EIC-100569,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Confocal imaging (hour),Light microscopy,45.00,1,45.00,2026-06-20,2026-05-19,2026-05-21,2026-05-21,"Pell, Corwin",2026,True,UC Davis
+EIC-100570,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Light-sheet session (hour),Light microscopy,70.00,3,210.00,2024-09-15,2024-08-05,2024-08-06,2024-08-16,"Ridley, Juno",2025,True,UC Davis
+EIC-100571,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2023-11-15,2023-09-29,2023-09-30,2023-10-16,"Pell, Corwin",2024,True,UC Davis
+EIC-100572,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Image analysis consult (hour),Analysis,60.00,2,120.00,2022-12-15,2022-10-27,2022-10-29,2022-11-15,"Ridley, Juno",2023,True,UC Davis
+EIC-100573,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2026-05-05,2026-03-17,2026-03-18,2026-04-05,"Pell, Corwin",2026,True,UC Davis
+EIC-100574,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2026-05-08,2026-03-20,2026-03-20,2026-04-08,"Ridley, Juno",2026,True,UC Davis
+EIC-100575,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Image analysis consult (hour),Analysis,60.00,6,360.00,2023-11-28,2023-10-21,2023-10-24,2023-10-29,"Pell, Corwin",2024,True,UC Davis
+EIC-100576,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Confocal imaging (hour),Light microscopy,45.00,4,180.00,2025-08-12,2025-07-04,2025-07-04,2025-07-13,"Ridley, Juno",2026,True,UC Davis
+EIC-100577,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Super-resolution session (hour),Super-resolution,95.00,3,285.00,2023-10-16,2023-08-24,2023-08-27,2023-09-16,"Ridley, Juno",2024,True,UC Davis
+EIC-100578,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Light-sheet session (hour),Light microscopy,70.00,6,420.00,2025-11-22,2025-10-06,2025-10-06,2025-10-23,"Ridley, Juno",2026,True,UC Davis
+EIC-100579,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Confocal imaging (hour),Light microscopy,45.00,3,135.00,2026-09-15,2026-08-12,2026-08-15,2026-08-16,"Pell, Corwin",2027,True,UC Davis
+EIC-100580,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Instrument training,Training,150.00,1,150.00,2024-10-16,2024-08-27,2024-08-27,2024-09-16,"Ridley, Juno",2025,True,UC Davis
+EIC-100581,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Image analysis consult (hour),Analysis,60.00,1,60.00,2026-11-24,2026-10-17,2026-10-17,2026-10-25,"Ridley, Juno",2027,True,UC Davis
+EIC-100582,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Super-resolution session (hour),Super-resolution,95.00,1,95.00,2025-07-05,2025-05-18,2025-05-19,2025-06-05,"Ridley, Juno",2025,True,UC Davis
+EIC-100583,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Light-sheet session (hour),Light microscopy,70.00,1,70.00,2026-09-03,2026-07-31,2026-07-31,2026-08-04,"Pell, Corwin",2027,True,UC Davis
+EIC-100584,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Image analysis consult (hour),Analysis,60.00,3,180.00,2026-09-12,2026-08-11,2026-08-11,2026-08-13,"Pell, Corwin",2027,True,UC Davis
+EIC-100585,Cisneros-Lau Gil,EIC Internal Development,ACCT-1034,Electron microscopy grid prep,Electron microscopy,120.00,3,360.00,2022-12-08,2022-10-23,2022-10-25,2022-11-08,"Pell, Corwin",2023,True,UC Davis

@@ -1,0 +1,35 @@
+group,affiliation,college,department,confidence,reason,confirmed
+"Thornbury, Alma",UC Davis,College of Biological Sciences,Molecular and Cellular Biology,high,PPMS department field,Y
+"Arkwright, Delphine",UC Davis,School of Medicine,Internal Medicine,high,PPMS department field,Y
+"Baskerville, Tomas",UC Davis,College of Engineering,Biomedical Engineering,high,PPMS department field,Y
+"Calloway, Imani",UC Davis,College of Agricultural and Environmental Sciences,Animal Science,high,PPMS department field,Y
+"Drummond, Priya",UC Davis,School of Veterinary Medicine,"Pathology, Microbiology and Immunology",high,PPMS department field,Y
+"Easterbrook, Felix",UC Davis,College of Biological Sciences,"Neurobiology, Physiology and Behavior",high,PPMS department field,Y
+"Fairweather, Nadia",UC Davis,School of Medicine,Cell Biology and Human Anatomy,high,PPMS department field,Y
+"Galbraith, Owen",UC Davis,College of Engineering,Chemical Engineering,high,PPMS department field,Y
+"Hollingsworth, Mei",UC Davis,College of Agricultural and Environmental Sciences,Plant Sciences,high,PPMS department field,Y
+"Ingleby, Rafael",UC Davis,School of Veterinary Medicine,"Pathology, Microbiology and Immunology",high,PPMS department field,Y
+"Jessup, Kalani",UC Davis,College of Biological Sciences,Molecular and Cellular Biology,high,PPMS department field,Y
+"Kettering, Sofia",UC Davis,School of Medicine,Ophthalmology,high,PPMS department field,Y
+"Lindqvist, Arjun",UC Davis,College of Engineering,Biomedical Engineering,high,PPMS department field,Y
+"Merriweather, Chiara",UC Davis,College of Agricultural and Environmental Sciences,Animal Science,high,PPMS department field,Y
+"Northcott, Emeka",UC Davis,School of Veterinary Medicine,"Pathology, Microbiology and Immunology",high,PPMS department field,Y
+"Ostrander, Yuki",UC Davis,College of Biological Sciences,"Neurobiology, Physiology and Behavior",high,PPMS department field,Y
+"Pemberton, Lucia",UC Davis,School of Medicine,Internal Medicine,high,PPMS department field,Y
+"Quenneville, Dario",UC Davis,College of Engineering,Chemical Engineering,high,PPMS department field,Y
+"Rasmussen-Hale, Ines",UC Davis,College of Agricultural and Environmental Sciences,Plant Sciences,high,PPMS department field,Y
+"Stavros, Bettina",UC Davis,School of Veterinary Medicine,"Pathology, Microbiology and Immunology",high,PPMS department field,Y
+"Thistlewood, Kenji",UC Davis,College of Biological Sciences,Molecular and Cellular Biology,high,PPMS department field,Y
+"Underhill, Marisol",UC Davis,School of Medicine,Cell Biology and Human Anatomy,high,PPMS department field,Y
+"Vanterpool, Hugo",UC Davis,College of Engineering,Biomedical Engineering,high,PPMS department field,Y
+"Whitcombe, Anika",UC Davis,College of Agricultural and Environmental Sciences,Animal Science,high,PPMS department field,Y
+"Yarborough, Teodor",UC Davis,School of Veterinary Medicine,"Pathology, Microbiology and Immunology",high,PPMS department field,Y
+"Zelenko, Farah",UC Davis,College of Biological Sciences,"Neurobiology, Physiology and Behavior",high,PPMS department field,Y
+"Ashdown, Ravi",UC Davis,School of Medicine,Ophthalmology,high,PPMS department field,Y
+"Brightwater, Lena",Ext-UC,,,medium,PPMS affiliation,Y
+"Copperfield, Mateo",Ext-UC,,,medium,PPMS affiliation,Y
+"Dunmore, Signe",Ext-UC,,,medium,PPMS affiliation,Y
+"Elsworth, Tariq",Ext-NP,,,medium,PPMS affiliation,Y
+"Foxhall, Greta",Ext-NP,,,medium,PPMS affiliation,Y
+Coastal Biotech Inc,Ext-FP,,,medium,PPMS affiliation,Y
+"Larkspur, Noor",Ext-FP,,,medium,PPMS affiliation,Y

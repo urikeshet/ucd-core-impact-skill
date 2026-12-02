@@ -1,0 +1,13 @@
+grant,activity,ic,awardee,start,end,title,all_pis,n_papers,pmids,fiscal_years_counted,dollars_counted,latest_year_award,active_at_window_end,held_by_core_user
+P01NS990135,P01,NINDS,UNIVERSITY OF CALIFORNIA AT DAVIS,2023-04-01,2028-03-31,Two-photon imaging of cilia length control,"Baskerville, Tomas",2,99000009;99000005,2024-2026,4155000,1385000,True,True
+R03GM990163,R03,NIGMS,UNIVERSITY OF CALIFORNIA AT DAVIS,2023-04-01,2025-03-31,Super-resolution imaging of chondrocyte mechanics,"Fairweather, Nadia",3,99000001;99000002;99000009,2024-2025,130000,65000,False,True
+R01GM990184,R01,NIGMS,UNIVERSITY OF CALIFORNIA AT DAVIS,2020-09-01,2025-08-31,High-content screening of adipocyte lipid droplets,"Jessup, Kalani",3,99000005;99000006;99000001,2024-2025,816000,408000,False,True
+R01GM990198,R01,NIGMS,UNIVERSITY OF CALIFORNIA AT DAVIS,2021-04-01,2026-03-31,Live-cell imaging of zebrafish heart regeneration,"Lindqvist, Arjun",1,99000010,2024-2026,975000,325000,False,True
+R01HL990247,R01,NHLBI,UNIVERSITY OF CALIFORNIA AT DAVIS,2021-12-01,2026-11-30,Cryo-electron microscopy of retinal ganglion cell survival,"Rasmussen-Hale, Ines",1,99000002,2024-2026,1266000,422000,True,True
+R01AG990254,R01,NIA,UNIVERSITY OF CALIFORNIA AT DAVIS,2023-07-01,2028-06-30,Light-sheet microscopy of zebrafish heart regeneration,"Rasmussen-Hale, Ines",1,99000005,2024-2026,1122000,374000,True,True
+K99AI990261,K99,NIAID,UNIVERSITY OF CALIFORNIA AT DAVIS,2021-09-01,2023-08-31,Light-sheet microscopy of bacterial biofilm architecture,"Thistlewood, Kenji",2,99000007;99000003,,0,0,False,False
+R03CA990275,R03,NCI,UNIVERSITY OF CALIFORNIA AT DAVIS,2023-07-01,2025-06-30,Light-sheet microscopy of tumor spheroid invasion,"Yarborough, Teodor",2,99000002;99000006,2024-2025,140000,70000,False,True
+U01GM990314,U01,NIGMS,UNIVERSITY OF CALIFORNIA AT DAVIS,2020-09-01,2025-08-31,Confocal microscopy of zebrafish heart regeneration,"Halloran, Esme",2,99000002;99000010,2024-2025,1800000,900000,False,False
+R35NS990325,R35,NINDS,UNIVERSITY OF CALIFORNIA SAN FRANCISCO,2021-09-01,2026-08-31,Expansion microscopy of root hair development,"Ivers, Paolo",2,99000006;99000003,2024-2026,1851000,617000,True,False
+K99DK990336,K99,NIDDK,UNIVERSITY OF CALIFORNIA AT DAVIS,2022-09-01,2027-08-31,Confocal microscopy of mouse lymph node remodeling,"Morrow, Isidro",2,99000005;99000011,2024-2026,402000,134000,True,False
+R01ES990347,R01,NIEHS,UNIVERSITY OF CALIFORNIA SAN FRANCISCO,2023-09-01,2028-08-31,Confocal microscopy of bacterial biofilm architecture,"Nettleford, Saoirse",1,99000005,2024-2026,1416000,472000,True,False

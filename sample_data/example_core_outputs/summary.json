@@ -1,0 +1,305 @@
+{
+ "core_name": "Example Imaging Core",
+ "window": {
+  "start": "2023-07-01",
+  "end": "2026-06-30",
+  "nih_fiscal_years": [
+   2024,
+   2025,
+   2026
+  ]
+ },
+ "dollar_rule": "ordered_years",
+ "dollar_rule_text": "Dollars are the NIH awards for the grant's budget year(s) in which a holder of the grant ordered from the core. An order after the last budget year (a no-cost extension) adds no dollars.",
+ "grant_rule": "A grant counts only if it was active on a date its holder ordered from the core inside the window.",
+ "usage_source": "ucd-core-financials orders.csv",
+ "usage": {
+  "billings": 86755.75,
+  "unique_pis": 33,
+  "orders": 362,
+  "by_fiscal_year": {
+   "2025": {
+    "billings": 27064.25,
+    "pis": 30,
+    "orders": 120
+   },
+   "2026": {
+    "billings": 29798.0,
+    "pis": 30,
+    "orders": 126
+   },
+   "2024": {
+    "billings": 29893.5,
+    "pis": 31,
+    "orders": 116
+   }
+  },
+  "by_affiliation": {
+   "UC Davis": {
+    "billings": 71415.0,
+    "pis": 27,
+    "orders": 320
+   },
+   "Ext-UC": {
+    "billings": 1265.0,
+    "pis": 2,
+    "orders": 4
+   },
+   "Ext-NP": {
+    "billings": 8794.25,
+    "pis": 2,
+    "orders": 28
+   },
+   "Ext-FP": {
+    "billings": 5281.5,
+    "pis": 2,
+    "orders": 10
+   }
+  },
+  "by_college": {
+   "College of Biological Sciences": {
+    "billings": 19190.0,
+    "pis": 6
+   },
+   "School of Medicine": {
+    "billings": 15510.0,
+    "pis": 6
+   },
+   "College of Engineering": {
+    "billings": 12045.0,
+    "pis": 5
+   },
+   "College of Agricultural and Environmental Sciences": {
+    "billings": 10945.0,
+    "pis": 5
+   },
+   "School of Veterinary Medicine": {
+    "billings": 13725.0,
+    "pis": 5
+   }
+  }
+ },
+ "nih_held": {
+  "grants": 24,
+  "grants_with_dollars_counted": 24,
+  "core_users_with_grants": 13,
+  "dollar_rule": "ordered_years",
+  "dollars_counted": 34159000,
+  "latest_year_award_sum": 13145000,
+  "active_at_window_end": {
+   "grants": 13,
+   "dollars_counted": 26064000
+  },
+  "by_institute": {
+   "NINDS": {
+    "grants": 2,
+    "dollars": 5860000
+   },
+   "NCI": {
+    "grants": 6,
+    "dollars": 5286000
+   },
+   "NIAMS": {
+    "grants": 1,
+    "dollars": 419000
+   },
+   "NEI": {
+    "grants": 3,
+    "dollars": 9492000
+   },
+   "NIGMS": {
+    "grants": 3,
+    "dollars": 1513000
+   },
+   "NHLBI": {
+    "grants": 3,
+    "dollars": 3987000
+   },
+   "NIA": {
+    "grants": 2,
+    "dollars": 1288000
+   },
+   "NIMH": {
+    "grants": 1,
+    "dollars": 4425000
+   },
+   "NIDCR": {
+    "grants": 1,
+    "dollars": 284000
+   },
+   "NIEHS": {
+    "grants": 1,
+    "dollars": 513000
+   },
+   "NIAID": {
+    "grants": 1,
+    "dollars": 1092000
+   }
+  },
+  "by_activity_code": {
+   "R21": {
+    "grants": 3,
+    "dollars": 955000
+   },
+   "U01": {
+    "grants": 2,
+    "dollars": 6008000
+   },
+   "R01": {
+    "grants": 9,
+    "dollars": 8993000
+   },
+   "P01": {
+    "grants": 4,
+    "dollars": 16197000
+   },
+   "R03": {
+    "grants": 4,
+    "dollars": 630000
+   },
+   "K99": {
+    "grants": 1,
+    "dollars": 284000
+   },
+   "R35": {
+    "grants": 1,
+    "dollars": 1092000
+   }
+  },
+  "by_fiscal_year": {
+   "2022": 815000,
+   "2023": 10594000,
+   "2024": 7929000,
+   "2025": 10630000,
+   "2026": 4191000
+  },
+  "by_college": {
+   "School of Medicine": {
+    "grants": 7,
+    "dollars": 8666000
+   },
+   "College of Engineering": {
+    "grants": 4,
+    "dollars": 10288000
+   },
+   "School of Veterinary Medicine": {
+    "grants": 6,
+    "dollars": 8367000
+   },
+   "College of Agricultural and Environmental Sciences": {
+    "grants": 4,
+    "dollars": 3299000
+   },
+   "College of Biological Sciences": {
+    "grants": 2,
+    "dollars": 803000
+   }
+  },
+  "by_affiliation": {
+   "UC Davis": {
+    "grants": 23,
+    "dollars": 31423000
+   },
+   "Ext-UC": {
+    "grants": 1,
+    "dollars": 2736000
+   }
+  },
+  "top10_share_of_dollars": 0.834,
+  "multi_user_grants": 1,
+  "not_active_when_used": 5,
+  "grants_in_no_cost_extension_when_used": 0,
+  "records_matched_by_fiscal_year_fallback": 0,
+  "institution_mismatches_to_review": 1,
+  "users_without_confirmed_institution": 2
+ },
+ "nih_paper_linked": {
+  "papers_checked": 12,
+  "papers_with_grants": 9,
+  "grants": 12,
+  "dollars_counted": 14073000,
+  "dollar_rule": "window_years",
+  "dollar_rule_text": "Paper-linked grants have no order dates, so their dollars are always the NIH award records in the NIH fiscal years matching the window.",
+  "by_institute": {
+   "NINDS": {
+    "grants": 2,
+    "dollars": 6006000
+   },
+   "NIGMS": {
+    "grants": 4,
+    "dollars": 3721000
+   },
+   "NHLBI": {
+    "grants": 1,
+    "dollars": 1266000
+   },
+   "NIA": {
+    "grants": 1,
+    "dollars": 1122000
+   },
+   "NIAID": {
+    "grants": 1,
+    "dollars": 0
+   },
+   "NCI": {
+    "grants": 1,
+    "dollars": 140000
+   },
+   "NIDDK": {
+    "grants": 1,
+    "dollars": 402000
+   },
+   "NIEHS": {
+    "grants": 1,
+    "dollars": 1416000
+   }
+  },
+  "by_activity_code": {
+   "P01": {
+    "grants": 1,
+    "dollars": 4155000
+   },
+   "R03": {
+    "grants": 2,
+    "dollars": 270000
+   },
+   "R01": {
+    "grants": 5,
+    "dollars": 5595000
+   },
+   "K99": {
+    "grants": 2,
+    "dollars": 402000
+   },
+   "U01": {
+    "grants": 1,
+    "dollars": 1800000
+   },
+   "R35": {
+    "grants": 1,
+    "dollars": 1851000
+   }
+  },
+  "also_held_by_users": 7
+ },
+ "current": {
+  "as_of": "2026-11-15",
+  "grants": 10,
+  "latest_year_award_sum": 7397000
+ },
+ "nsf": {
+  "awards": 3,
+  "core_users": 3,
+  "obligated_total": 1460500,
+  "not_active_when_used": 0,
+  "dollar_rule": "whole_award",
+  "dollar_rule_text": "NSF dollars are the whole award obligated to date: NSF gives one total per award, not per year."
+ },
+ "skipped_not_a_person": [
+  "Coastal Biotech Inc"
+ ],
+ "lookup_failed": [],
+ "notes": [
+  "Synthetic output for the fictional Example Imaging Core. Every name and number is invented."
+ ]
+}

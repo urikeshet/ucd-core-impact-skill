@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+dist/
+.pytest_cache/
+.claude/
+_validation/
+sample_data/example_core/out/impact/
+institutions.csv
+!sample_data/example_core/institutions.csv

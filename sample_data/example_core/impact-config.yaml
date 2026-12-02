@@ -1,0 +1,62 @@
+# Settings for ucd-core-impact. Edit, then re-run. Nothing here is sent anywhere.
+core_name: "Example Imaging Core"
+short_name: "EIC"
+home_institution: "University of California Davis"   # how the home campus is matched to NIH awardee names
+
+# Reporting window: any dates you choose. Either start and end, or years (the last N complete UC
+# fiscal years, July 1 - June 30). All empty = the last three complete UC fiscal years.
+window:
+  start: 2023-07-01
+  end: 2026-06-30
+  years:
+
+# Which NIH dollars count for a grant held by a core user. One rule is fixed: a grant counts only if
+# it was active on a date its holder ordered from the core inside the window. Then choose:
+#   ordered_years  only the grant's budget year(s) in which the holder ordered (strictest; the default)
+#   whole_grant    every fiscal year of the grant, also before the window (widest)
+#   window_years   the NIH fiscal years that match the window
+# '--dollars' on the grants command overrides this for one run.
+grant_dollars: ordered_years
+
+# PIs whose grants are not "user" grants (the core's director or faculty lead), written as in PPMS.
+exclude_pis: ["Thornbury, Alma"]          # - "Lastname, Firstname"
+# Internal billing lines: PPMS name -> the real PI.
+aliases: {"EIC Internal Development": "Thornbury, Alma"}              # "Core Account Name": "Lastname, Firstname"
+# The core's own grants (core project numbers, e.g. S10OD012345). Never counted.
+own_grants: [S10OD990001]
+# Core staff, removed from the prospect list.
+core_staff: ['Thornbury, Alma', 'Pell, Corwin', 'Ridley, Juno']
+
+prospects:
+  scope: uc              # campus | uc | region | us
+  # term: weight. Used for the NIH RePORTER text search and for scoring. Confirm before running.
+  search_terms: {confocal: 2, cryo-EM: 1, light-sheet: 3, live-cell imaging: 2, super-resolution: 3,
+  two-photon: 2}
+  # What the core offers, one line per service: "Name: what it measures, sample types". Take it from the
+  # core's services/assays web page and confirm it with the core. Fit review is skipped while this is empty.
+  services:
+  - "Confocal microscopy: fixed and live cells and tissue sections, multi-channel fluorescence"
+  - "Light-sheet imaging: cleared organs and whole small organisms (zebrafish, organoids), live or fixed"
+  - "Super-resolution microscopy: STED and SIM of fixed cells, nanoscale protein localization"
+  - "Two-photon imaging: deep-tissue and intravital imaging in live animals"
+  - "Image analysis: segmentation, tracking and quantification of imaging data"
+  activity_codes: [R01, R21, R03, R35, R37, R61, R33, R56, U01, U19, UG3, UH3, P01, P30, P50,
+                   DP1, DP2, DP5, K08, K23, K01, K99, R00, RF1]
+  min_months_remaining: 12
+  region_states: [CA]
+  region_zip_range: [93900, 96199]   # Northern California
+  top_n_us: 200
+  min_score: 0.70
+  papers_per_pi: 3
+  include_sbir: false
+
+mail:                    # drafts only; this skill never sends email
+  sender_name: ""
+  sender_title: ""
+  reply_to: ""
+  website: ""
+  subject: "{core_short} services for your NIH-funded work on {topic}"
+  rates_note:            # one sentence per tier, optional
+    uc: ""
+    academic: ""
+    industry: ""
