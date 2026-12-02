@@ -15,6 +15,8 @@ folder works as a fallback for the grants part.
 
 ## Install
 
+New to Claude skills? Follow the step-by-step [getting started guide](docs/getting-started.md).
+
 Install [ucd-core-financials](https://github.com/bsphinney/ucd-core-financials-skill) first; this
 skill reads its outputs.
 
