@@ -306,8 +306,8 @@ def core_papers(cfg, client, s=None, log=None):
 
 
 def _expand_stem(term, texts):
-    """'metabolom*' -> the most frequent full word in `texts` starting with the stem ('metabolomics'),
-    or None if the papers never use it. A multi-word stem ('untargeted metabolom*') keeps its words."""
+    """'proteom*' -> the most frequent full word in `texts` starting with the stem ('proteomics'),
+    or None if the papers never use it. A multi-word stem ('quantitative proteom*') keeps its words."""
     stem = re.sub(r"[\"']", "", term).rstrip("*").strip().lower()
     if not stem or "*" in stem:
         return None

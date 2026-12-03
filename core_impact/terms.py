@@ -10,7 +10,7 @@ Deterministic and dependency-free. Frequency alone surfaces the words of scienti
   same word, e.g. "chromatography mass" inside "liquid chromatography mass spectrometry");
 - a shorter term is counted only where it occurs outside an
   already kept longer term, so "mass" and "spectrometry" vanish when "mass spectrometry" is kept,
-  while "metabolomics" survives because it also occurs on its own;
+  while "proteomics" survives because it also occurs on its own;
 - singular and plural are one term (the more frequent spelling is shown);
 - the core's own vocabulary (core-config.yaml publications.technique_terms, wildcards stripped) and
   the configured search_terms always come first.
