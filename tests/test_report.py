@@ -181,3 +181,26 @@ def test_whole_grant_figures_label_the_rule_and_fold_old_years(core):
     assert "whole_grant" in fy["caption"] and "FY1985" in fy["caption"]
     linked = d["figures"]["nih_held_vs_paper_linked"]["caption"]
     assert "whole_grant" in linked and "window's fiscal years" in linked
+
+
+def test_editable_pptx(core):
+    """Native charts PowerPoint can open: whole-EMU positions, no names, held-by wording."""
+    import zipfile
+    from pptx import Presentation
+    from core_impact import slides
+    cfg = config.load(core)
+    figures.run(cfg)
+    path = Path(slides.build(cfg))
+    prs = Presentation(path)
+    charts = [sh for s in prs.slides for sh in s.shapes if sh.has_chart]
+    assert len(prs.slides) == 1 + len(ALL_FIGS) and len(charts) >= len(ALL_FIGS)
+    with zipfile.ZipFile(path) as z:
+        xml = " ".join(z.read(n).decode("utf-8") for n in z.namelist()
+                       if n.startswith(("ppt/slides/slide", "ppt/charts/chart")) and n.endswith(".xml"))
+    assert not re.search(r'<a:(?:off|ext) [^>]*="\d+\.\d+"', xml)     # PowerPoint refuses fractional EMUs
+    names, titles = _people(core)
+    text = " ".join(sh.text_frame.text for s in prs.slides for sh in s.shapes if sh.has_text_frame) + " " + xml
+    for n in names | titles:
+        assert n not in text, n
+    low = text.lower()
+    assert all(f" {w} by" not in low and f"core {w}" not in low for w in BANNED_WORDS)

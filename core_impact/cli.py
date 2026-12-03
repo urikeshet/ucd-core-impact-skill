@@ -29,7 +29,7 @@ def main(argv=None):
     g.add_argument("--limit", type=int, help="only the first N PIs (quick test)")
     g.add_argument("--dollars", choices=list(config.DOLLAR_RULES),
                    help="which NIH dollars to count (overrides grant_dollars in impact-config.yaml)")
-    cmd("report", "figures and impact.xlsx from the last 'grants' run (offline)")
+    cmd("report", "figures, editable PowerPoint charts and impact.xlsx from the last 'grants' run (offline)")
     p = cmd("prospects", "NIH-funded PIs who are not yet users, ranked against the core's papers")
     p.add_argument("--scope", choices=["campus", "uc", "region", "us"])
     p.add_argument("--limit", type=int, help="cap RePORTER records per search (quick test)")
@@ -56,8 +56,9 @@ def main(argv=None):
         from . import grants
         res = grants.run(cfg, client, nsf=a.nsf, current=a.current, limit=a.limit)
     elif a.cmd == "report":
-        from . import figures, workbook
+        from . import figures, slides, workbook
         res = {"figures": figures.run(cfg), "workbook": workbook.run(cfg)}
+        res["slides"] = slides.build(cfg)
     elif a.cmd == "prospects":
         from . import prospects
         res = (prospects.print_suggested_terms(cfg, client) if a.suggest_terms

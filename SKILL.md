@@ -93,7 +93,7 @@ How to say each number. Use the sentence for the rule in `summary.json` (`dollar
 
 ### 6. Figures and workbook
 
-`python run.py report <folder>` (offline) writes presentation figures to `out/impact/share/` (aggregates only, no names) and `out/impact/internal/impact.xlsx`.
+`python run.py report <folder>` (offline) writes presentation figures to `out/impact/share/` (aggregates only, no names): PNG and SVG, and `impact_figures.pptx` with the same figures as native PowerPoint charts the person can restyle and edit (right-click a chart > Edit Data). It also writes `out/impact/internal/impact.xlsx`. The outreach list and drafts are Excel workbooks (`outreach_targets.xlsx`, `outreach_mailmerge.xlsx`) with filters on every column.
 
 ### 7. Report back
 

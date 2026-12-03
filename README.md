@@ -52,7 +52,7 @@ window, or `--years N` for the last N complete UC fiscal years (default: three);
 | `init` | Writes `impact-config.yaml` next to `core-config.yaml` (never overwrites). |
 | `institutions` | Proposes each PI's institution in `institutions.csv`. You confirm the rows. |
 | `grants [--nsf] [--current] [--dollars ...]` | NIH grants held by core users, and grants linked to core papers. `--nsf` adds NSF awards; `--current` adds grants active today; `--dollars ordered_years\|whole_grant\|window_years` picks which dollars count (overrides `grant_dollars`). |
-| `report` | Figures and `impact.xlsx` from the last `grants` run. Offline. |
+| `report` | Figures, editable PowerPoint charts and `impact.xlsx` from the last `grants` run. Offline. |
 | `prospects [--scope campus\|uc\|region\|us]` | NIH-funded PIs who are not yet users, ranked against the core's papers. |
 | `emails` | Looks up contact emails for the prospect list. |
 | `mailmerge` | Drafts one message per prospect. Nothing is sent. |
@@ -69,7 +69,8 @@ python run.py report sample_data/example_core
 Everything goes under `<core folder>/out/impact/`:
 
 - `summary.json`: every headline number.
-- `share/`: figures (PNG and SVG) and `figure_data.json`. Aggregates only, no names: safe to share.
+- `share/`: figures (PNG and SVG), `impact_figures.pptx` (the same figures as native PowerPoint charts you
+  can restyle and edit) and `figure_data.json`. Aggregates only, no names: safe to share.
 - `internal/`: `impact.xlsx` and the CSVs behind it. Names PIs; keep it internal.
 - `outreach/`: `outreach_targets.xlsx`, the mail-merge file and drafts. Internal.
 

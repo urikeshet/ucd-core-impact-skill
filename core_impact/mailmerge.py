@@ -224,6 +224,7 @@ def run(cfg, include_deprioritized=False):
                     c.hyperlink = u
                     c.style = "Hyperlink"
         ws.freeze_panes = "A2"
+        ws.auto_filter.ref = ws.dimensions
     return dict(drafted=len(df), dropped=dropped, per_list=df["list"].value_counts().to_dict() if len(df) else {},
                 sent=0, csv=str(csv), xlsx=str(xlsx),
                 note="Drafts only. Review them, then send from your own mail client.")

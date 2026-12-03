@@ -111,9 +111,10 @@ Everything is written under `out/impact/` in your core's folder:
 | File | What it is | Share it? |
 |---|---|---|
 | `share/*.png`, `*.svg` | Figures: by NIH institute, by fiscal year, by activity code, held vs paper-linked | Yes. Aggregates only, no names |
+| `share/impact_figures.pptx` | The same figures as PowerPoint charts you can restyle, recolour and edit | Yes |
 | `summary.json`, `impact_facts.json` | Every headline number with its definition | Yes |
 | `internal/impact.xlsx` | Every grant and PI behind the numbers | No. Keep inside the core |
-| `outreach/` | Prospect list and draft emails | No. Keep inside the core |
+| `outreach/*.xlsx` | Prospect list and draft emails, as Excel workbooks with filters | No. Keep inside the core |
 
 **Say it right.** The grants are *held by investigators who used the core*. The skill does not
 show that the core supported or produced that funding, and the wording rules in the skill keep
